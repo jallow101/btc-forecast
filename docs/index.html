@@ -419,11 +419,11 @@ Promise.all(['meta', 'forecast', 'qgrid', 'history', 'risk', 'lowdist', 'lowmont
     D.live = D.live || [];
     const wk = $('wk'), F = D.forecast;
     wk.min = F[0].week_ending; wk.max = F[F.length - 1].week_ending;
-    // any day maps to the week that contains it (weeks end Saturday)
+    // any day maps to the week that contains it (weeks end Sunday)
     const pickWeek = (day) => (F.find((r) => r.week_ending >= day) || F[F.length - 1]).week_ending;
     const def = F.find((r) => r.week_ending >= '2027-04-24') || F[Math.min(22, F.length - 1)];
     WK = def.week_ending; wk.value = WK;
-    const setNote = (day) => { $('wk-note').textContent = day && day !== WK ? '→ week ending ' + fd(pd(WK)) : 'week ending Saturday'; };
+    const setNote = (day) => { $('wk-note').textContent = day && day !== WK ? '→ week ending ' + fd(pd(WK)) : 'week ending Sunday (exchange weekly close)'; };
     setNote(WK);
     wk.addEventListener('change', () => { if (!wk.value) return; WK = pickWeek(wk.value < wk.min ? wk.min : wk.value); setNote(wk.value); selectedCard(); fan(); tables(); resetBand(); });
     ['b-lo', 'b-hi'].forEach((id) => $(id).addEventListener('input', () => { bandEdited = true; $('b-preset').value = ''; band(); }));

@@ -46,6 +46,8 @@ def run(w, refit_weeks=REFIT_WEEKS, store=BACKTEST_CSV, genesis="2009-01-03", fi
     old = pd.read_csv(store, parse_dates=["t"]) if os.path.exists(store) else pd.DataFrame(columns=["t", "h"])
     if len(old) and "refit" in old.columns and old["refit"].iloc[0] != refit_weeks:
         old = pd.DataFrame(columns=["t", "h"])               # stored with another cadence: rebuild
+    if len(old) and len(w) and pd.Timestamp(old["t"].iloc[-1]).dayofweek != w.index[-1].dayofweek:
+        old = pd.DataFrame(columns=["t", "h"])               # stored with another week end (e.g. Saturday): rebuild
     done = set(zip(old["t"], old["h"])) if len(old) else set()
     tasks = []
     for h in HORIZONS:

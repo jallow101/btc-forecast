@@ -70,7 +70,7 @@ def odds(risk, week, level, field="p_touch"):
 
 
 def plan_week(forecast, day):
-    """The forecast week that contains the plan date (weeks end Saturday)."""
+    """The forecast week that contains the plan date (weeks end Sunday)."""
     return next((f["week_ending"] for f in forecast if f["week_ending"] >= day), forecast[-1]["week_ending"])
 
 

@@ -1,4 +1,4 @@
-"""Market signals beyond price, as weekly features (weeks end Saturday).
+"""Market signals beyond price, as weekly features (weeks end Sunday).
   fng        Crypto Fear & Greed index (alternative.me), weekly mean, and its 4-week change
   funding    BTC perpetual funding rate (BitMEX XBTUSD), weekly mean, annualised
   dxy        Broad US dollar index (FRED DTWEXBGS), 13-week log change
@@ -9,6 +9,7 @@ import io
 import json
 import time
 import urllib.request
+from .features import WEEK
 
 import numpy as np
 import pandas as pd
@@ -124,9 +125,9 @@ def _load(name):
 
 
 def weekly_features(index):
-    """Signal features aligned to the price model's weekly index (weeks ending Saturday)."""
+    """Signal features aligned to the price model's weekly index (weeks ending Sunday)."""
     out = pd.DataFrame(index=index)
-    wk = lambda s, how="mean": getattr(s.resample("W-SAT"), how)().reindex(index)
+    wk = lambda s, how="mean": getattr(s.resample(WEEK), how)().reindex(index)
     fng = _load("fng")
     if fng is not None:
         f = wk(fng)

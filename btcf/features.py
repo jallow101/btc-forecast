@@ -1,8 +1,10 @@
-"""Weekly BTC dataset + features. Weeks end Saturday. The latest week may be partial (still open):
+"""Weekly BTC dataset + features. Weeks run Monday-Sunday (the exchanges' weekly candle) and end Sunday. The latest week may be partial (still open):
 it is used as the starting point for forecasts but never as a training target."""
 import numpy as np
 import pandas as pd
 from .paths import DAILY_CSV
+
+WEEK = "W-SUN"          # weekly candle Mon 00:00 -> Sun 23:59 UTC, like Binance/Bybit/TradingView
 
 HALVINGS = pd.to_datetime(["2012-11-28", "2016-07-09", "2020-05-11", "2024-04-20"])
 HORIZONS = [1, 2, 4, 8, 12, 16, 20, 26, 39, 52, 78, 104, 156, 208]
@@ -16,9 +18,9 @@ def load_daily(path=DAILY_CSV):
 
 
 def weekly(daily):
-    w = daily.resample("W-SAT").agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
-    w["complete"] = w.index <= daily.index.max()          # week's Saturday already has a daily close
-    w["last_day"] = daily["close"].resample("W-SAT").apply(lambda s: s.index.max()).reindex(w.index)
+    w = daily.resample(WEEK).agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
+    w["complete"] = w.index <= daily.index.max()          # week's Sunday already has a daily close
+    w["last_day"] = daily.index.to_series().resample(WEEK).max().reindex(w.index)
     return w
 
 
