@@ -1,5 +1,5 @@
 {
- "made": "2026-12-02T00:34+00:00",
+ "made": "2026-12-02T23:23+00:00",
  "period": {
   "BTC": [
    "2025-10-28",
@@ -15,13 +15,13 @@
   ]
  },
  "every_fill": {
-  "n": 607,
+  "n": 604,
   "avg_pct": -0.28,
   "win_pct": 45,
   "tp_pct": 42,
-  "usd_total_2500": -4182,
+  "usd_total_2500": -4183,
   "by_exit": {
-   "not moving": 281,
+   "not moving": 278,
    "TP": 255,
    "stop": 65,
    "3 days": 6
@@ -34,71 +34,61 @@
  },
  "setup_only": {
   "n": 36,
-  "avg_pct": 0.08,
-  "win_pct": 50,
-  "tp_pct": 50,
-  "usd_total_2500": 73,
+  "avg_pct": -0.07,
+  "win_pct": 47,
+  "tp_pct": 47,
+  "usd_total_2500": -63,
   "by_exit": {
-   "TP": 18,
+   "TP": 17,
    "not moving": 15,
-   "stop": 3
+   "stop": 4
   },
   "by_coin": {
-   "BTC": -0.24,
-   "ETH": 0.27,
+   "BTC": -0.32,
+   "ETH": -0.14,
    "SOL": 0.57
   },
   "ci90_avg_pct": [
-   -0.63,
-   0.78
+   -0.81,
+   0.67
   ]
  },
  "oversold_only": {
-  "n": 177,
+  "n": 178,
   "avg_pct": -0.28,
   "win_pct": 45,
   "tp_pct": 44,
-  "usd_total_2500": -1219,
+  "usd_total_2500": -1243,
   "by_exit": {
    "TP": 78,
-   "not moving": 70,
+   "not moving": 71,
    "stop": 27,
    "3 days": 2
   },
   "by_coin": {
-   "BTC": -0.25,
+   "BTC": -0.26,
    "ETH": -0.49,
    "SOL": -0.02
   }
  },
  "magnet_only": {
-  "n": 162,
-  "avg_pct": -0.26,
+  "n": 158,
+  "avg_pct": -0.3,
   "win_pct": 41,
   "tp_pct": 39,
-  "usd_total_2500": -1052,
+  "usd_total_2500": -1166,
   "by_exit": {
-   "not moving": 87,
-   "TP": 63,
-   "stop": 12
+   "not moving": 83,
+   "TP": 62,
+   "stop": 13
   },
   "by_coin": {
-   "BTC": -0.39,
-   "ETH": -0.22,
+   "BTC": -0.41,
+   "ETH": -0.3,
    "SOL": -0.13
   }
  },
  "setup_trades": [
-  {
-   "coin": "BTC",
-   "d": "2025-11-19",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "not moving",
-   "ret": -2.05,
-   "exit_d": "2025-11-19"
-  },
   {
    "coin": "BTC",
    "d": "2025-11-22",
@@ -208,6 +198,16 @@
    "why": "TP",
    "ret": 2.2,
    "exit_d": "2026-11-22"
+  },
+  {
+   "coin": "ETH",
+   "d": "2025-10-30",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "stop",
+   "ret": -4.24,
+   "exit_d": "2025-10-30"
   },
   {
    "coin": "ETH",
