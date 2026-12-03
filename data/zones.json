@@ -152,6 +152,62 @@
    "price": 38,
    "title": "LONG-TERM ladder: SOL $38",
    "plan": "Buy $450 SOL spot (3 of 3)."
+  },
+  {
+   "id": "exit-btc-56200",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 56200,
+   "title": "EXIT 1/3: BTC hit $56.2k (first liquidity cluster)",
+   "plan": "Sell 1/3 of BTC spot + the perp's first half. Locks in profit whatever happens next."
+  },
+  {
+   "id": "exit-btc-57400",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 57400,
+   "title": "EXIT 2/3: BTC hit $57.4k (main 1h/4h cluster)",
+   "plan": "Sell the next 1/3 and close the rest of the perp. Keep the last 1/3 as a runner only while the 4h candle stays above its MA25."
+  },
+  {
+   "id": "exit-btc-59500",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 59500,
+   "title": "EXIT 3/3: BTC at $59.5-60k (where the dump started)",
+   "plan": "Sell the runner if: 4h RSI > 70, a rejection wick, or funding > 0.03%. Otherwise trail it and sell on the first 4h close below the 4h MA25."
+  },
+  {
+   "id": "exit-btc-61700",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 61700,
+   "title": "BTC tagged the $61.7k 4h cluster",
+   "plan": "Anything left: sell. This is the top of the expected 55-60k range."
+  },
+  {
+   "id": "exit-eth-1668",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1668,
+   "title": "EXIT 1/3: ETH hit $1,668",
+   "plan": "Sell 1/3 of ETH."
+  },
+  {
+   "id": "exit-eth-1695",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1695,
+   "title": "EXIT 2/3: ETH hit $1,695 (1h cluster)",
+   "plan": "Sell the next 1/3. Runner stays while the 4h holds its MA25."
+  },
+  {
+   "id": "exit-eth-1728",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1728,
+   "title": "EXIT 3/3: ETH at $1,728-1,731 (biggest cluster above)",
+   "plan": "Sell the runner here or on the first 4h close below the 4h MA25."
   }
  ]
 }
