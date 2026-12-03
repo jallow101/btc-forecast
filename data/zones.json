@@ -26,14 +26,6 @@
    "plan": "Buy ~40% ($2,000) with limits $54,500 and $53,200. OCO: TP $57,500 then $60,000, stop $51,600 (Market)."
   },
   {
-   "id": "btc-48000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 48000,
-   "title": "BTC entered the long-term $48k–30k zone",
-   "plan": "Start the $11k 3-year plan: first tranche of the BTC allocation (spot, no leverage above $40k)."
-  },
-  {
    "id": "btc-64600",
    "coin": "BTC",
    "dir": "up",
@@ -58,20 +50,108 @@
    "plan": "Buy ~40% with limits $1,535 and $1,500. OCO: TP $1,610 then $1,700, stop $1,468 (Market)."
   },
   {
-   "id": "eth-1350",
-   "coin": "ETH",
-   "dir": "down",
-   "price": 1350,
-   "title": "ETH at the long-term buy area (~BTC $48k)",
-   "plan": "Long-term ETH tranche of the 3-year plan."
-  },
-  {
    "id": "eth-1845",
    "coin": "ETH",
    "dir": "up",
    "price": 1845,
    "title": "ETH above yesterday's spike high ($1,845)",
    "plan": "A daily close above $1,845 weakens the bearish view; next liquidity $1,880–1,900."
+  },
+  {
+   "id": "lt-btc-48000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 48000,
+   "title": "LONG-TERM ladder #1: BTC $48k",
+   "plan": "Buy $1,000 BTC spot (tranche 1 of 5). No stop - long-term hold."
+  },
+  {
+   "id": "lt-btc-44000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 44000,
+   "title": "LONG-TERM ladder #2: BTC $44k",
+   "plan": "Buy $1,250 BTC spot (tranche 2 of 5)."
+  },
+  {
+   "id": "lt-btc-40000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 40000,
+   "title": "LONG-TERM ladder #3: BTC $40k",
+   "plan": "Buy $1,500 BTC spot (tranche 3 of 5)."
+  },
+  {
+   "id": "lt-btc-36000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 36000,
+   "title": "LONG-TERM ladder #4: BTC $36k",
+   "plan": "Buy $1,250 BTC spot (tranche 4 of 5). Reserve unlocked: up to $2k BTC perp long at 2x ISOLATED."
+  },
+  {
+   "id": "lt-btc-32000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 32000,
+   "title": "LONG-TERM ladder #5: BTC $32k",
+   "plan": "Buy $1,000 BTC spot (tranche 5 of 5). Reserve: rest of the $3-5k."
+  },
+  {
+   "id": "lt-eth-1350",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1350,
+   "title": "LONG-TERM ladder: ETH $1,350",
+   "plan": "Buy $500 ETH spot (1 of 4)."
+  },
+  {
+   "id": "lt-eth-1250",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1250,
+   "title": "LONG-TERM ladder: ETH $1,250",
+   "plan": "Buy $750 ETH spot (2 of 4)."
+  },
+  {
+   "id": "lt-eth-1150",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1150,
+   "title": "LONG-TERM ladder: ETH $1,150",
+   "plan": "Buy $750 ETH spot (3 of 4)."
+  },
+  {
+   "id": "lt-eth-1050",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1050,
+   "title": "LONG-TERM ladder: ETH $1,050",
+   "plan": "Buy $750 ETH spot (4 of 4)."
+  },
+  {
+   "id": "lt-sol-52",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 52,
+   "title": "LONG-TERM ladder: SOL $52",
+   "plan": "Buy $400 SOL spot (1 of 3)."
+  },
+  {
+   "id": "lt-sol-45",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 45,
+   "title": "LONG-TERM ladder: SOL $45",
+   "plan": "Buy $450 SOL spot (2 of 3)."
+  },
+  {
+   "id": "lt-sol-38",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 38,
+   "title": "LONG-TERM ladder: SOL $38",
+   "plan": "Buy $450 SOL spot (3 of 3)."
   }
  ]
 }
