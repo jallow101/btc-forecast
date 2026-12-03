@@ -34,6 +34,9 @@ jobs:
           end=$(( $(date +%s) + 340*60 ))
           while [ "$(date +%s)" -lt "$end" ]; do
             git pull -q --rebase || true            # pick up the newest daily predictions/backtest
+            # GitHub barely runs the hourly liquidity schedule, so start it ourselves once an hour
+            hr=$(date -u +%F-%H)
+            if [ ! -f "/tmp/liq_$hr" ]; then gh workflow run liquidity.yml --ref main >/dev/null 2>&1 || true; touch "/tmp/liq_$hr"; fi
             # GitHub runs the 01:40 daily schedule hours late, so start it ourselves at ~00:20 UTC
             today=$(date -u +%F); mins=$(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) ))
             if [ "$mins" -ge 20 ] && [ "$mins" -lt 240 ] && [ ! -f "/tmp/daily_$today" ]; then
