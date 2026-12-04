@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T00:34+00:00",
+ "made": "2026-12-04T02:34+00:00",
  "rules": {
   "tp_pct": 1.0,
   "sl": "below support, 0.8-2.0%",
@@ -140,8 +140,8 @@
     "per_day": 5.46,
     "win": 52.5,
     "avg_net_pct": -0.245,
-    "total_net_pct": -522.8,
-    "max_dd_pct": 523.6,
+    "total_net_pct": -521.8,
+    "max_dd_pct": 522.6,
     "avg_sl_pct": 1.46,
     "ci90_avg_pct": [
      -0.287,
@@ -161,10 +161,10 @@
       "n": 364,
       "per_day": 0.93,
       "win": 46.4,
-      "avg_net_pct": -0.387,
-      "total_net_pct": -140.7,
-      "max_dd_pct": 142.3,
-      "avg_sl_pct": 1.45
+      "avg_net_pct": -0.384,
+      "total_net_pct": -139.7,
+      "max_dd_pct": 141.3,
+      "avg_sl_pct": 1.44
      },
      "Late": {
       "n": 250,
@@ -199,8 +199,8 @@
       "n": 742,
       "per_day": 1.9,
       "win": 53.8,
-      "avg_net_pct": -0.233,
-      "total_net_pct": -173.2,
+      "avg_net_pct": -0.232,
+      "total_net_pct": -172.2,
       "max_dd_pct": 172.0,
       "avg_sl_pct": 1.47
      },
@@ -226,7 +226,7 @@
      "max_dd_usd": 3756.0
     },
     "halves_avg_pct": [
-     -0.255,
+     -0.254,
      -0.234
     ],
     "recent": [
@@ -3247,49 +3247,49 @@
   "all": {
    "n": 9000,
    "per_day": 23.02,
-   "win": 54.3,
-   "avg_net_pct": -0.213,
-   "total_net_pct": -1912.6,
-   "max_dd_pct": 1911.7,
+   "win": 54.1,
+   "avg_net_pct": -0.217,
+   "total_net_pct": -1957.1,
+   "max_dd_pct": 1959.5,
    "avg_sl_pct": 1.5
   },
   "Asia": {
-   "n": 3001,
+   "n": 3004,
    "per_day": 7.68,
-   "win": 55.2,
-   "avg_net_pct": -0.197,
-   "total_net_pct": -589.9,
-   "max_dd_pct": 597.6,
+   "win": 54.7,
+   "avg_net_pct": -0.211,
+   "total_net_pct": -633.9,
+   "max_dd_pct": 637.7,
    "avg_sl_pct": 1.5
   },
   "Europe": {
-   "n": 1894,
-   "per_day": 4.84,
-   "win": 53.2,
-   "avg_net_pct": -0.245,
-   "total_net_pct": -464.0,
-   "max_dd_pct": 466.7,
+   "n": 1922,
+   "per_day": 4.92,
+   "win": 53.1,
+   "avg_net_pct": -0.248,
+   "total_net_pct": -476.1,
+   "max_dd_pct": 476.7,
    "avg_sl_pct": 1.5
   },
   "US": {
-   "n": 2998,
-   "per_day": 7.67,
-   "win": 54.9,
-   "avg_net_pct": -0.199,
-   "total_net_pct": -595.6,
-   "max_dd_pct": 593.9,
+   "n": 2988,
+   "per_day": 7.64,
+   "win": 54.6,
+   "avg_net_pct": -0.2,
+   "total_net_pct": -596.3,
+   "max_dd_pct": 606.0,
    "avg_sl_pct": 1.5
   },
   "Late": {
-   "n": 1107,
-   "per_day": 2.83,
-   "win": 52.5,
-   "avg_net_pct": -0.238,
-   "total_net_pct": -263.2,
-   "max_dd_pct": 266.6,
+   "n": 1086,
+   "per_day": 2.78,
+   "win": 52.6,
+   "avg_net_pct": -0.231,
+   "total_net_pct": -250.9,
+   "max_dd_pct": 256.4,
    "avg_sl_pct": 1.5
   }
  },
  "pick": "I_C+asia+capitulation",
- "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.21%)"
+ "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.22%)"
 }
