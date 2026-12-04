@@ -351,10 +351,16 @@ def evaluate(log, asset):
         return []
     act = d.reindex(lg.target_date)
     lg["act_hi"], lg["act_lo"] = act.high.to_numpy(), act.low.to_numpy()
+    lg["act_open"], lg["act_close"] = act.open.to_numpy(), act.close.to_numpy()
+    # day's full swing (high vs low) and close-to-close move: a "shock day" is outside what a range model is for
+    lg["swing_pct"] = (lg.act_hi / lg.act_lo - 1) * 100
+    lg["move_pct"] = (lg.act_close / lg.act_open - 1) * 100
     lg["hi_in"] = (lg.act_hi >= lg.hi_q10) & (lg.act_hi <= lg.hi_q90)
     lg["lo_in"] = (lg.act_lo >= lg.lo_q10) & (lg.act_lo <= lg.lo_q90)
     lg["hi_err_pct"] = (lg.act_hi / lg.hi_q50 - 1) * 100
     lg["lo_err_pct"] = (lg.act_lo / lg.lo_q50 - 1) * 100
+    lg["day_in"] = lg.hi_in & lg.lo_in
+    lg["shock"] = (lg.swing_pct >= 8) | (lg.move_pct.abs() >= 6)
     lg["target_date"] = lg.target_date.dt.strftime("%Y-%m-%d")
     return lg.round(4).to_dict("records")
 
@@ -386,7 +392,11 @@ def run_live(site_root=None):
                       "hi_cover": float(np.mean([r["hi_in"] for r in k1]) * 100) if k1 else None,
                       "lo_cover": float(np.mean([r["lo_in"] for r in k1]) * 100) if k1 else None,
                       "hi_mae": float(np.mean([abs(r["hi_err_pct"]) for r in k1])) if k1 else None,
-                      "lo_mae": float(np.mean([abs(r["lo_err_pct"]) for r in k1])) if k1 else None}
+                      "lo_mae": float(np.mean([abs(r["lo_err_pct"]) for r in k1])) if k1 else None,
+                      "day_cover": float(np.mean([r["day_in"] for r in k1]) * 100) if k1 else None,
+                      "shocks": int(sum(r["shock"] for r in k1)),
+                      "day_cover_normal": float(np.mean([r["day_in"] for r in k1 if not r["shock"]]) * 100)
+                      if any(not r["shock"] for r in k1) else None}
         dd = load(a).tail(30)
         recent = [[str(i.date()), r.open, r.high, r.low, r.close] for i, r in dd.iterrows()]
         out = {"asset": key, "made": datetime.now(timezone.utc).isoformat(), "pred": latest[key], "recent": recent,

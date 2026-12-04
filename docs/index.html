@@ -76,7 +76,7 @@ ul { margin: 6px 0 0; padding-left: 1.2em; }
     <div class="tw"><table><thead><tr><th>Day (UTC)</th><th>Low</th><th>Low 80% range</th><th>High</th><th>High 80% range</th><th>Expected swing</th></tr></thead><tbody id="dr-t"></tbody></table></div>
     <h2 style="margin-top:14px">Scored so far (tomorrow's forecast vs what happened)</h2>
     <div class="stats" id="dr-live"></div>
-    <div class="tw"><table><thead><tr><th>Day</th><th>Pred. low</th><th>Actual low</th><th></th><th>Pred. high</th><th>Actual high</th><th></th></tr></thead><tbody id="dr-s"></tbody></table></div>
+    <div class="tw"><table><thead><tr><th>Day</th><th>Pred. low</th><th>Actual low</th><th></th><th>Pred. high</th><th>Actual high</th><th></th><th>Whole day</th></tr></thead><tbody id="dr-s"></tbody></table></div>
     <p class="muted" id="dr-bt"></p>
   </section>
 
@@ -399,9 +399,9 @@ function dailyRange(R) {
   });
   // live scoring
   const S = R.scored || [], L = R.live || {};
-  $('dr-live').innerHTML = L.n ? `<div><b>${L.n}</b> days scored</div><div>High inside 80% range: <b>${L.hi_cover.toFixed(0)}%</b></div><div>Low inside 80% range: <b>${L.lo_cover.toFixed(0)}%</b></div><div>Typical miss: high <b>${L.hi_mae.toFixed(2)}%</b>, low <b>${L.lo_mae.toFixed(2)}%</b></div>` : '<div class="muted">First score appears after tomorrow\'s close.</div>';
+  $('dr-live').innerHTML = L.n ? `<div><b>${L.n}</b> days scored</div><div>High inside 80% range: <b>${L.hi_cover.toFixed(0)}%</b></div><div>Low inside 80% range: <b>${L.lo_cover.toFixed(0)}%</b></div><div>Typical miss: high <b>${L.hi_mae.toFixed(2)}%</b>, low <b>${L.lo_mae.toFixed(2)}%</b></div>${L.day_cover != null ? `<div>Whole day inside (high and low): <b>${L.day_cover.toFixed(0)}%</b>${L.shocks ? ` · ${L.day_cover_normal != null ? L.day_cover_normal.toFixed(0) + '% on normal days, ' : ''}${L.shocks} shock day${L.shocks > 1 ? 's' : ''} ⚡ (swing ≥ 8% or move ≥ 6%)` : ''}</div>` : ''}` : '<div class="muted">First score appears after tomorrow\'s close.</div>';
   const ok = (b) => b ? '✅' : '❌';
-  $('dr-s').innerHTML = S.slice(-14).reverse().map((r) => `<tr><td>${r.target_date}</td><td>${f(r.lo_q50)}</td><td>${f(r.act_lo)}</td><td>${ok(r.lo_in)}</td><td>${f(r.hi_q50)}</td><td>${f(r.act_hi)}</td><td>${ok(r.hi_in)}</td></tr>`).join('');
+  $('dr-s').innerHTML = S.slice(-14).reverse().map((r) => `<tr><td>${r.target_date}</td><td>${f(r.lo_q50)}</td><td>${f(r.act_lo)}</td><td>${ok(r.lo_in)}</td><td>${f(r.hi_q50)}</td><td>${f(r.act_hi)}</td><td>${ok(r.hi_in)}</td><td>${r.day_in === undefined ? '' : (r.day_in ? '✅' : '❌')}${r.shock ? ` ⚡ ${r.move_pct >= 0 ? '+' : ''}${(+r.move_pct).toFixed(1)}%` : ''}</td></tr>`).join('');
   const B = R.backtest;
   if (B) {
     const k1 = B.by_k['1'], m1 = k1.model, b1 = k1.baseline_60d, yr = B.yesterday_range_mae;
