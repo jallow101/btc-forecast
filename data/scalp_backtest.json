@@ -1,10 +1,10 @@
 {
- "made": "2026-12-04T02:33:28.134562+00:00",
+ "made": "2026-12-04T08:18:47.225892+00:00",
  "15m": {
   "BTC": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-04 02:30"
+    "2026-12-04 08:15"
    ],
    "days": 64,
    "1_rsi_hook": {
@@ -38,33 +38,33 @@
     "n": 0
    },
    "random": {
-    "win": 40.8,
-    "avg_net_pct": -0.364
+    "win": 40.0,
+    "avg_net_pct": -0.382
    }
   },
   "ETH": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-04 02:30"
+    "2026-12-04 08:15"
    ],
    "days": 64,
    "1_rsi_hook": {
-    "n": 96,
-    "per_day": 1.5,
-    "win": 44.8,
-    "avg_net_pct": -0.295,
-    "total_net_pct": -28.32,
-    "max_dd_pct": 31.65,
-    "avg_hold_bars": 13.5
+    "n": 98,
+    "per_day": 1.53,
+    "win": 44.9,
+    "avg_net_pct": -0.293,
+    "total_net_pct": -28.72,
+    "max_dd_pct": 32.05,
+    "avg_hold_bars": 13.3
    },
    "2_hook+room": {
-    "n": 76,
-    "per_day": 1.19,
-    "win": 42.1,
-    "avg_net_pct": -0.346,
-    "total_net_pct": -26.32,
-    "max_dd_pct": 28.85,
-    "avg_hold_bars": 14.2
+    "n": 78,
+    "per_day": 1.22,
+    "win": 42.3,
+    "avg_net_pct": -0.343,
+    "total_net_pct": -26.72,
+    "max_dd_pct": 29.25,
+    "avg_hold_bars": 13.9
    },
    "3_hook+room+support": {
     "n": 32,
@@ -79,33 +79,33 @@
     "n": 0
    },
    "random": {
-    "win": 43.5,
-    "avg_net_pct": -0.325
+    "win": 43.2,
+    "avg_net_pct": -0.333
    }
   },
   "SOL": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-04 02:30"
+    "2026-12-04 08:15"
    ],
    "days": 64,
    "1_rsi_hook": {
-    "n": 102,
-    "per_day": 1.59,
-    "win": 41.2,
-    "avg_net_pct": -0.376,
-    "total_net_pct": -38.4,
+    "n": 103,
+    "per_day": 1.61,
+    "win": 41.7,
+    "avg_net_pct": -0.365,
+    "total_net_pct": -37.6,
     "max_dd_pct": 45.2,
-    "avg_hold_bars": 13.0
+    "avg_hold_bars": 12.9
    },
    "2_hook+room": {
-    "n": 89,
-    "per_day": 1.39,
-    "win": 41.6,
-    "avg_net_pct": -0.369,
-    "total_net_pct": -32.8,
+    "n": 90,
+    "per_day": 1.41,
+    "win": 42.2,
+    "avg_net_pct": -0.356,
+    "total_net_pct": -32.0,
     "max_dd_pct": 39.2,
-    "avg_hold_bars": 13.6
+    "avg_hold_bars": 13.5
    },
    "3_hook+room+support": {
     "n": 31,
@@ -126,20 +126,20 @@
     "avg_hold_bars": 9.0
    },
    "random": {
-    "win": 42.3,
-    "avg_net_pct": -0.344
+    "win": 42.8,
+    "avg_net_pct": -0.335
    }
   },
   "pooled": {
    "1_rsi_hook": {
-    "n": 273,
-    "win": 42.9,
-    "avg_net_pct": -0.34
+    "n": 276,
+    "win": 43.1,
+    "avg_net_pct": -0.335
    },
    "2_hook+room": {
-    "n": 223,
-    "win": 41.7,
-    "avg_net_pct": -0.36
+    "n": 226,
+    "win": 42.0,
+    "avg_net_pct": -0.353
    },
    "3_hook+room+support": {
     "n": 87,
@@ -152,9 +152,9 @@
     "avg_net_pct": -1.2
    },
    "random": {
-    "n": 36426,
-    "win": 42.3,
-    "avg_net_pct": -0.343
+    "n": 36545,
+    "win": 42.2,
+    "avg_net_pct": -0.347
    }
   }
  },
@@ -162,9 +162,9 @@
   "BTC": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-04 02:00"
+    "2026-12-04 08:00"
    ],
-   "days": 220,
+   "days": 221,
    "1_rsi_hook": {
     "n": 92,
     "per_day": 0.42,
@@ -209,9 +209,9 @@
   "ETH": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-04 02:00"
+    "2026-12-04 08:00"
    ],
-   "days": 220,
+   "days": 221,
    "1_rsi_hook": {
     "n": 106,
     "per_day": 0.48,
@@ -232,7 +232,7 @@
    },
    "3_hook+room+support": {
     "n": 32,
-    "per_day": 0.15,
+    "per_day": 0.14,
     "win": 50.0,
     "avg_net_pct": -0.212,
     "total_net_pct": -6.79,
@@ -250,15 +250,15 @@
    },
    "random": {
     "win": 49.4,
-    "avg_net_pct": -0.207
+    "avg_net_pct": -0.209
    }
   },
   "SOL": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-04 02:00"
+    "2026-12-04 08:00"
    ],
-   "days": 220,
+   "days": 221,
    "1_rsi_hook": {
     "n": 104,
     "per_day": 0.47,
@@ -297,7 +297,7 @@
    },
    "random": {
     "win": 47.0,
-    "avg_net_pct": -0.251
+    "avg_net_pct": -0.252
    }
   },
   "pooled": {
@@ -322,9 +322,9 @@
     "avg_net_pct": -0.397
    },
    "random": {
-    "n": 45308,
+    "n": 45330,
     "win": 47.8,
-    "avg_net_pct": -0.231
+    "avg_net_pct": -0.233
    }
   }
  }
