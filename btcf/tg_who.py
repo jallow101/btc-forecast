@@ -40,5 +40,20 @@ def main():
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("## People who messaged the bot (last 24h)\n\n" + out + "\n")
 
 
+def test():
+    """Send a test message to the extra chats only, and say what is configured."""
+    from .alerts import _send_one
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    extra = [c.strip() for c in (os.environ.get("TELEGRAM_EXTRA_CHATS") or "").replace(";", ",").split(",") if c.strip()]
+    print(f"Extra chats configured: {len(extra)} -> {extra}")
+    if not extra:
+        print("TELEGRAM_EXTRA_CHATS is EMPTY: add it under Settings > Secrets and variables > Actions > Variables "
+              "(or Secrets) with exactly that name.")
+    for c in extra:
+        ok = _send_one(token, c, "✅ Test from the BTC forecast bot — you're set up to receive the alerts.")
+        print(c, "sent" if ok else "FAILED")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    test() if len(sys.argv) > 1 and sys.argv[1] == "test" else main()

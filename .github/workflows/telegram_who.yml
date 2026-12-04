@@ -16,5 +16,7 @@ jobs:
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          TELEGRAM_EXTRA_CHATS: ${{ vars.TELEGRAM_EXTRA_CHATS }}
-        run: python -m btcf.tg_who
+          TELEGRAM_EXTRA_CHATS: ${{ vars.TELEGRAM_EXTRA_CHATS || secrets.TELEGRAM_EXTRA_CHATS }}
+        run: |
+          python -m btcf.tg_who test
+          python -m btcf.tg_who
