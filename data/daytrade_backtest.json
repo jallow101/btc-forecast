@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T08:19+00:00",
+ "made": "2026-12-04T08:45+00:00",
  "rules": {
   "tp_pct": 1.0,
   "sl": "below support, 0.8-2.0%",
@@ -3247,49 +3247,49 @@
   "all": {
    "n": 9000,
    "per_day": 23.02,
-   "win": 52.6,
-   "avg_net_pct": -0.252,
-   "total_net_pct": -2267.5,
-   "max_dd_pct": 2274.6,
+   "win": 53.4,
+   "avg_net_pct": -0.233,
+   "total_net_pct": -2093.4,
+   "max_dd_pct": 2106.4,
    "avg_sl_pct": 1.5
   },
   "Asia": {
-   "n": 3004,
-   "per_day": 7.68,
-   "win": 53.7,
-   "avg_net_pct": -0.239,
-   "total_net_pct": -716.9,
-   "max_dd_pct": 721.7,
+   "n": 3013,
+   "per_day": 7.71,
+   "win": 54.3,
+   "avg_net_pct": -0.224,
+   "total_net_pct": -676.1,
+   "max_dd_pct": 681.5,
    "avg_sl_pct": 1.5
   },
   "Europe": {
-   "n": 1870,
-   "per_day": 4.78,
-   "win": 51.4,
-   "avg_net_pct": -0.289,
-   "total_net_pct": -541.1,
-   "max_dd_pct": 543.5,
+   "n": 1856,
+   "per_day": 4.75,
+   "win": 53.0,
+   "avg_net_pct": -0.257,
+   "total_net_pct": -477.3,
+   "max_dd_pct": 484.4,
    "avg_sl_pct": 1.5
   },
   "US": {
-   "n": 3010,
-   "per_day": 7.7,
+   "n": 3030,
+   "per_day": 7.75,
    "win": 53.2,
-   "avg_net_pct": -0.229,
-   "total_net_pct": -690.4,
-   "max_dd_pct": 701.8,
+   "avg_net_pct": -0.224,
+   "total_net_pct": -678.1,
+   "max_dd_pct": 691.1,
    "avg_sl_pct": 1.5
   },
   "Late": {
-   "n": 1116,
-   "per_day": 2.85,
-   "win": 50.0,
-   "avg_net_pct": -0.286,
-   "total_net_pct": -319.2,
-   "max_dd_pct": 324.1,
+   "n": 1101,
+   "per_day": 2.82,
+   "win": 52.0,
+   "avg_net_pct": -0.238,
+   "total_net_pct": -261.9,
+   "max_dd_pct": 275.1,
    "avg_sl_pct": 1.5
   }
  },
  "pick": "I_C+asia+capitulation",
- "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.25%)"
+ "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.23%)"
 }
