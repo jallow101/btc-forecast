@@ -563,6 +563,13 @@ def main():
         print(cal_block(calendar(7)))
         print(news_block(headlines(72)))
         return
+    try:                                   # this week's events for the website's "Coming up" card
+        cal = calendar(7) or []
+        (out / "events.json").write_text(json.dumps({"made": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+            "events": [{"t": e["t"].isoformat(timespec="minutes"), "title": e["title"], "forecast": e["forecast"],
+                        "previous": e["previous"]} for e in cal]}))
+    except Exception as e:  # noqa: BLE001
+        print("events.json failed:", e)
     {"weekly": weekly, "daily": daily, "check": check}[mode](out)
 
 
