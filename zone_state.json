@@ -1,0 +1,286 @@
+{
+ "btc-59500": {
+  "armed": false,
+  "last_ts": 1795588200,
+  "fired_at": 1795536000,
+  "fired_px": 59512.0
+ },
+ "btc-56800": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796276700,
+  "fired_px": 56782.0
+ },
+ "btc-55100": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796290200,
+  "fired_px": 53969.0
+ },
+ "btc-53500": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796290200,
+  "fired_px": 53969.0
+ },
+ "btc-48000": {
+  "armed": true,
+  "last_ts": 1796303700
+ },
+ "btc-64600": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "eth-1660": {
+  "armed": false,
+  "last_ts": 1795588200,
+  "fired_at": 1795570200,
+  "fired_px": 1661.0
+ },
+ "eth-1618": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796274900,
+  "fired_px": 1615.3
+ },
+ "eth-1540": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796407200,
+  "fired_px": 1546.3
+ },
+ "eth-1350": {
+  "armed": true,
+  "last_ts": 1796303700
+ },
+ "eth-1845": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "btc-predlow-2026-11-25": {
+  "armed": true,
+  "last_ts": 1795644900,
+  "fired_at": 1795606200,
+  "fired_px": 58571.0
+ },
+ "eth-predlow-2026-11-25": {
+  "armed": true,
+  "last_ts": 1795644900,
+  "fired_at": 1795591800,
+  "fired_px": 1640.3
+ },
+ "btc-predlow-2026-11-26": {
+  "armed": true,
+  "last_ts": 1795735800
+ },
+ "eth-predlow-2026-11-26": {
+  "armed": true,
+  "last_ts": 1795735800
+ },
+ "btc-predlow-2026-11-27": {
+  "armed": false,
+  "last_ts": 1795822200,
+  "fired_at": 1795790700,
+  "fired_px": 59182.0
+ },
+ "eth-predlow-2026-11-27": {
+  "armed": false,
+  "last_ts": 1795822200,
+  "fired_at": 1795790700,
+  "fired_px": 1653.8
+ },
+ "btc-predlow-2026-11-28": {
+  "armed": false,
+  "last_ts": 1795854600,
+  "fired_at": 1795849200,
+  "fired_px": 59677.0
+ },
+ "eth-predlow-2026-11-28": {
+  "armed": true,
+  "last_ts": 1795854600
+ },
+ "btc-deeplow-2026-11-28": {
+  "armed": true,
+  "last_ts": 1795908600
+ },
+ "eth-deeplow-2026-11-28": {
+  "armed": true,
+  "last_ts": 1795908600
+ },
+ "btc-deeplow-2026-11-29": {
+  "armed": true,
+  "last_ts": 1795995000
+ },
+ "eth-deeplow-2026-11-29": {
+  "armed": true,
+  "last_ts": 1795995000
+ },
+ "btc-deeplow-2026-11-30": {
+  "armed": true,
+  "last_ts": 1796081400,
+  "fired_at": 1796069700,
+  "fired_px": 57857.0
+ },
+ "eth-deeplow-2026-11-30": {
+  "armed": true,
+  "last_ts": 1796081400
+ },
+ "btc-deeplow-2026-12-01": {
+  "armed": true,
+  "last_ts": 1796167800
+ },
+ "eth-deeplow-2026-12-01": {
+  "armed": true,
+  "last_ts": 1796167800
+ },
+ "btc-deeplow-2026-12-02": {
+  "armed": true,
+  "last_ts": 1796254200
+ },
+ "eth-deeplow-2026-12-02": {
+  "armed": true,
+  "last_ts": 1796254200
+ },
+ "btc-deeplow-2026-12-03": {
+  "armed": false,
+  "last_ts": 1796340600,
+  "fired_at": 1796276700,
+  "fired_px": 56782.0
+ },
+ "eth-deeplow-2026-12-03": {
+  "armed": true,
+  "last_ts": 1796340600,
+  "fired_at": 1796321700,
+  "fired_px": 1579.0
+ },
+ "lt-btc-48000": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796415300,
+  "fired_px": 47732.0
+ },
+ "lt-btc-44000": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796465700,
+  "fired_px": 43651.0
+ },
+ "lt-btc-40000": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-btc-36000": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-btc-32000": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-eth-1350": {
+  "armed": false,
+  "last_ts": 1796506200,
+  "fired_at": 1796472900,
+  "fired_px": 1330.1
+ },
+ "lt-eth-1250": {
+  "armed": true,
+  "last_ts": 1796506200,
+  "fired_at": 1796475600,
+  "fired_px": 1274.0
+ },
+ "lt-eth-1150": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-eth-1050": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-sol-52": {
+  "armed": true,
+  "last_ts": 1796506200,
+  "fired_at": 1796425200,
+  "fired_px": 55.338
+ },
+ "lt-sol-45": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "lt-sol-38": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-btc-56200": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-btc-57400": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-btc-59500": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-btc-61700": {
+  "armed": true,
+  "last_ts": 1796370300
+ },
+ "exit-eth-1668": {
+  "armed": true,
+  "last_ts": 1796370300
+ },
+ "exit-eth-1695": {
+  "armed": true,
+  "last_ts": 1796370300
+ },
+ "exit-eth-1728": {
+  "armed": true,
+  "last_ts": 1796370300
+ },
+ "btc-deeplow-2026-12-04": {
+  "armed": false,
+  "last_ts": 1796427000,
+  "fired_at": 1796423400,
+  "fired_px": 47425.0
+ },
+ "eth-deeplow-2026-12-04": {
+  "armed": false,
+  "last_ts": 1796427000,
+  "fired_at": 1796418900,
+  "fired_px": 1507.2
+ },
+ "exit-btc-58600": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-eth-1700": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-eth-1730": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-eth-1765": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "exit-eth-1800": {
+  "armed": true,
+  "last_ts": 1796506200
+ },
+ "btc-deeplow-2026-12-05": {
+  "armed": true,
+  "last_ts": 1796506200,
+  "fired_at": 1796474700,
+  "fired_px": 41298.0
+ },
+ "eth-deeplow-2026-12-05": {
+  "armed": true,
+  "last_ts": 1796506200,
+  "fired_at": 1796485500,
+  "fired_px": 1287.8
+ }
+}

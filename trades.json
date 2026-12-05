@@ -1,0 +1,151 @@
+{
+ "trades": [
+  {
+   "id": "ETH-2026-12-03 00:15",
+   "coin": "ETH",
+   "time": "2026-12-03 00:15",
+   "session": "Asia",
+   "entry": 1655.7,
+   "tp": 1672.257,
+   "sl": 1642.4544,
+   "size": 2500,
+   "rule": "I_C+asia+capitulation",
+   "rsi6": 54.2,
+   "supports": {
+    "swing_low": 1655.3
+   },
+   "pred_hi": 1699.942,
+   "liq_above": 1697.64375,
+   "extras": [
+    "magnet"
+   ],
+   "status": "SL",
+   "taken": true,
+   "skip_reason": null,
+   "live": true,
+   "alerted": true,
+   "max_seen": 1670.7,
+   "min_seen": 1645.4,
+   "exit": 1642.4544,
+   "exit_time": "2026-12-03 05:00",
+   "pnl_usd": -25.0,
+   "ret_pct": -1.0,
+   "result": "missed"
+  }
+ ],
+ "made": "2026-12-05T21:47+00:00",
+ "watch": [
+  {
+   "coin": "BTC",
+   "time": "2026-12-05 21:30",
+   "price": 43742.0,
+   "rsi6": 67.1,
+   "session": "Late",
+   "ok": {
+    "hook": false,
+    "room": true,
+    "hold": true,
+    "support": false,
+    "stopped": true,
+    "no_cascade": false,
+    "btc_ok": true,
+    "asia": false,
+    "stretch": false,
+    "capitulation": false,
+    "magnet": true
+   },
+   "need": [
+    "hook",
+    "room",
+    "hold",
+    "support",
+    "stopped",
+    "no_cascade",
+    "btc_ok",
+    "asia",
+    "capitulation"
+   ],
+   "met": 4,
+   "of": 9
+  },
+  {
+   "coin": "ETH",
+   "time": "2026-12-05 21:30",
+   "price": 1339.5,
+   "rsi6": 70.4,
+   "session": "Late",
+   "ok": {
+    "hook": false,
+    "room": true,
+    "hold": true,
+    "support": false,
+    "stopped": true,
+    "no_cascade": true,
+    "btc_ok": true,
+    "asia": false,
+    "stretch": true,
+    "capitulation": false,
+    "magnet": false
+   },
+   "need": [
+    "hook",
+    "room",
+    "hold",
+    "support",
+    "stopped",
+    "no_cascade",
+    "btc_ok",
+    "asia",
+    "capitulation"
+   ],
+   "met": 5,
+   "of": 9
+  },
+  {
+   "coin": "SOL",
+   "time": "2026-12-05 21:30",
+   "price": 57.281,
+   "rsi6": 75.4,
+   "session": "Late",
+   "ok": {
+    "hook": false,
+    "room": true,
+    "hold": true,
+    "support": false,
+    "stopped": true,
+    "no_cascade": true,
+    "btc_ok": true,
+    "asia": false,
+    "stretch": false,
+    "capitulation": false,
+    "magnet": true
+   },
+   "need": [
+    "hook",
+    "room",
+    "hold",
+    "support",
+    "stopped",
+    "no_cascade",
+    "btc_ok",
+    "asia",
+    "capitulation"
+   ],
+   "met": 5,
+   "of": 9
+  }
+ ],
+ "rule": "I_C+asia+capitulation",
+ "gated": true,
+ "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.24%)",
+ "limits": {
+  "size": 2500,
+  "max_open": 2,
+  "max_per_day": 7,
+  "tp": 0.01,
+  "fee": 0.002,
+  "max_losses": 2,
+  "goal": 50,
+  "budget": 5000
+ }
+}
