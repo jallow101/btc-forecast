@@ -1,0 +1,51 @@
+{
+ "made": "2026-12-05T16:03:02.539904+00:00",
+ "revised": true,
+ "plans": {
+  "BTC": {
+   "price": 42360.0,
+   "trend": "down",
+   "heavy": "above",
+   "case": "against",
+   "inval": 54126.0,
+   "mtf_up": 46138.71068616227,
+   "mtf_dn": 39935.61,
+   "mtf_up_w": 2.5671689528230988,
+   "mtf_dn_w": 0.790327226626784
+  },
+  "ETH": {
+   "price": 1289.5,
+   "trend": "down",
+   "heavy": "above",
+   "case": "against",
+   "inval": 1563.7000000000003,
+   "mtf_up": 1434.4354853224606,
+   "mtf_dn": 1163.23225,
+   "mtf_up_w": 3.839397792217387,
+   "mtf_dn_w": 1.3054148155614624
+  },
+  "SOL": {
+   "price": 54.153,
+   "trend": "down",
+   "heavy": "below",
+   "case": "with",
+   "inval": 62.952862499999995,
+   "mtf_up": 62.952862499999995,
+   "mtf_dn": 51.92236173869697,
+   "mtf_up_w": 3.964409383493904,
+   "mtf_dn_w": 16.040852126050233
+  },
+  "WLD": {
+   "price": 0.18024,
+   "trend": "down",
+   "heavy": "below",
+   "case": "with",
+   "inval": 0.19675410763874307,
+   "mtf_up": 0.19675410763874307,
+   "mtf_dn": 0.16897500000000001,
+   "mtf_up_w": 4.788881046872438,
+   "mtf_dn_w": 11.77679713243721
+  }
+ },
+ "text": "\ud83d\udce3 Mid-week update \u2014 week of 05 Dec 2026\nWhat changed: BTC liquidity flipped: now heavier above; BTC moved -17.2% since the plan; ETH liquidity flipped: now heavier above; ETH moved -17.3% since the plan\n\nBTC $42,360 (-13.1% 24h) \u00b7 4h downtrend \u00b7 daily RSI6 4 (very oversold)\nDaily MA7 $54,126 \u00b7 MA25 $60,737\n7-day map: above $45,378 (+7.1%, 1.0) | below $39,977 (-5.6%, 0.7)\n1-month map: above $46,139 (+8.9%, 2.6) | below $39,936 (-5.7%, 0.8)\n\u2192 Liquidity heavier above; it is against the trend (weak edge)\n\u2022 A (trend): downtrend continues toward $39,977\n\u2022 B (magnet, weaker): liquidity is heavier above \u2192 squeeze toward $46,139 if price reclaims the daily MA7 $54,126\n\u2022 Invalidation: Daily close above $54,126 switches to plan B. Trend and liquidity disagree: smaller size\n\u2022 Buy-the-dip zones (liquidity below): $39,977, $39,936\n\u2022 Model, week to 2026-12-13: $42,253\u2013$49,263 (median $45,682)\n\nETH $1,290 (-16.8% 24h) \u00b7 4h downtrend \u00b7 daily RSI6 5 (very oversold)\nDaily MA7 $1,564 \u00b7 MA25 $1,713\n7-day map: above none | below $1,236 (-4.1%, 1.1)\n1-month map: above $1,434 (+11.2%, 3.8) | below $1,163 (-9.8%, 1.3)\n\u2192 Liquidity heavier above; it is against the trend (weak edge)\n\u2022 A (trend): downtrend continues toward $1,236\n\u2022 B (magnet, weaker): liquidity is heavier above \u2192 squeeze toward $1,434 if price reclaims the daily MA7 $1,564\n\u2022 Invalidation: Daily close above $1,564 switches to plan B. Trend and liquidity disagree: smaller size\n\u2022 Buy-the-dip zones (liquidity below): $1,236, $1,163\n\u2022 Model, week to 2026-12-13: $1,306\u2013$1,525 (median $1,413)\n\nSOL $54.15 (-12.8% 24h) \u00b7 4h downtrend \u00b7 daily RSI6 9 (very oversold)\nDaily MA7 $66.76 \u00b7 MA25 $71.27\n7-day map: above $58.42 (+7.9%, 4.1) | below $51.95 (-4.1%, 9.9)\n1-month map: above $62.95 (+16.2%, 4.0) | below $51.92 (-4.1%, 16.0)\n\u2192 Liquidity heavier below; it agrees with the trend (the case with a backtest edge)\n\u2022 A (main, backtest edge): trend and liquidity both point down \u2192 sweep toward $51.95\n\u2022 B: relief bounce into $58.42 first, then lower\n\u2022 Invalidation: 4h close above $62.95 cancels the bearish plan\n\u2022 Buy-the-dip zones (liquidity below): $51.95, $51.92\n\u2022 Model, week to 2026-12-13: $54.00\u2013$64.00 (median $57.00)\n\nWLD $0.1802 (-16.8% 24h) \u00b7 4h downtrend \u00b7 daily RSI6 10 (very oversold)\nDaily MA7 $0.2252 \u00b7 MA25 $0.2475\n7-day map: above $0.1940 (+7.6%, 0.9) | below $0.1692 (-6.1%, 7.2)\n1-month map: above $0.1968 (+9.2%, 4.8) | below $0.1690 (-6.2%, 11.8)\n\u2192 Liquidity heavier below; it agrees with the trend (the case with a backtest edge)\n\u2022 A (main, backtest edge): trend and liquidity both point down \u2192 sweep toward $0.1692\n\u2022 B: relief bounce into $0.1940 first, then lower\n\u2022 Invalidation: 4h close above $0.1968 cancels the bearish plan\n\u2022 Buy-the-dip zones (liquidity below): $0.1692, $0.1690\n\nExpected daily ranges (model, UTC days; 80% range in brackets):\n\u2022 BTC Sat: low $42,879 ($41,258\u2013$45,072) \u00b7 high $46,604 ($46,056\u2013$49,169)\n\u2022 BTC Sun: low $42,177 ($40,303\u2013$46,534) \u00b7 high $46,582 ($45,650\u2013$50,732)\n\u2022 ETH Sat: low $1,374 ($1,282\u2013$1,408) \u00b7 high $1,468 ($1,438\u2013$1,516)\n\u2022 ETH Sun: low $1,388 ($1,255\u2013$1,466) \u00b7 high $1,481 ($1,413\u2013$1,546)\n\u2022 SOL Sat: low $54.95 ($46.03\u2013$57.70) \u00b7 high $59.64 ($57.96\u2013$65.21)\n\u2022 SOL Sun: low $55.88 ($44.83\u2013$61.37) \u00b7 high $60.27 ($54.03\u2013$66.45)\n\nReal leverage (OKX perps):\n\u2022 BTC: Funding normal (+0.003%/8h): no side is badly crowded. Open interest -21.8% in 24h: leverage is being flushed out \u2014 moves after a flush are often cleaner. Long/short accounts 2.42: most traders are long \u2014 the crowd is often wrong at extremes (leans bearish). Last 24h on OKX: $86.8M longs and $63.5M shorts liquidated \u2014 mostly longs got wiped.\n\u2022 ETH: Funding normal (-0.003%/8h): no side is badly crowded. Open interest -18.2% in 24h: leverage is being flushed out \u2014 moves after a flush are often cleaner. Long/short accounts 3.93: most traders are long \u2014 the crowd is often wrong at extremes (leans bearish). Last 24h on OKX: $54.4M longs and $27.5M shorts liquidated \u2014 mostly longs got wiped.\n\n1% long setup: paper only, alerts off. 87 trades, 40.2% wins, -0.39% per trade after fees (random entries -0.34%)\n\nCalendar: no high-impact US data in this window\n\nHeadlines that could move it:\n\u2022 \u26a0\ufe0f You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust (Decrypt)\n\u2022 US economy loses 6,000 jobs in November ahead of Fed rate decision (Cointelegraph)\n\u2022 Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms (Decrypt)\n\u2022 Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data (CoinDesk)\n\u2022 Binance announces post-quantum upgrade for blockchain security (Cointelegraph)\n\u2022 Cathie Wood\u2019s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes (Decrypt)\n\nLiquidity = estimates from candles (backtest: useful as targets when they agree with the trend; buying a sweep alone did not work). Not financial advice.\nhttps://jallow101.github.io/btc-forecast/liquidity.html"
+}
