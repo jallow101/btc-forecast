@@ -1,5 +1,5 @@
 {
- "made": "2026-12-07T10:32+00:00",
+ "made": "2026-12-07T13:58+00:00",
  "period": {
   "BTC": [
    "2025-11-02",
@@ -15,80 +15,90 @@
   ]
  },
  "every_fill": {
-  "n": 606,
-  "avg_pct": -0.32,
+  "n": 607,
+  "avg_pct": -0.31,
   "win_pct": 44,
   "tp_pct": 42,
-  "usd_total_2500": -4783,
+  "usd_total_2500": -4745,
   "by_exit": {
    "not moving": 280,
-   "TP": 252,
+   "TP": 253,
    "stop": 68,
    "3 days": 6
   },
   "by_coin": {
-   "BTC": -0.3,
+   "BTC": -0.29,
    "ETH": -0.43,
    "SOL": -0.22
   }
  },
  "setup_only": {
-  "n": 41,
-  "avg_pct": 0.02,
+  "n": 39,
+  "avg_pct": -0.09,
   "win_pct": 46,
   "tp_pct": 46,
-  "usd_total_2500": 20,
+  "usd_total_2500": -83,
   "by_exit": {
-   "TP": 19,
-   "not moving": 19,
+   "TP": 18,
+   "not moving": 18,
    "stop": 3
   },
   "by_coin": {
-   "BTC": 0.33,
+   "BTC": 0.46,
    "ETH": -0.56,
-   "SOL": 0.24
+   "SOL": -0.2
   },
   "ci90_avg_pct": [
-   -0.7,
-   0.74
+   -0.8,
+   0.61
   ]
  },
  "oversold_only": {
-  "n": 204,
-  "avg_pct": -0.36,
-  "win_pct": 44,
-  "tp_pct": 42,
-  "usd_total_2500": -1827,
+  "n": 202,
+  "avg_pct": -0.3,
+  "win_pct": 45,
+  "tp_pct": 43,
+  "usd_total_2500": -1520,
   "by_exit": {
-   "not moving": 86,
-   "TP": 86,
-   "stop": 30,
+   "TP": 87,
+   "not moving": 84,
+   "stop": 29,
    "3 days": 2
   },
   "by_coin": {
-   "BTC": -0.37,
-   "ETH": -0.66,
-   "SOL": -0.04
+   "BTC": -0.32,
+   "ETH": -0.6,
+   "SOL": 0.02
   }
  },
  "magnet_only": {
-  "n": 153,
-  "avg_pct": -0.21,
+  "n": 151,
+  "avg_pct": -0.24,
   "win_pct": 42,
-  "tp_pct": 41,
-  "usd_total_2500": -784,
+  "tp_pct": 40,
+  "usd_total_2500": -888,
   "by_exit": {
-   "not moving": 80,
-   "TP": 62,
+   "not moving": 79,
+   "TP": 61,
    "stop": 11
   },
   "by_coin": {
-   "BTC": -0.24,
+   "BTC": -0.22,
    "ETH": -0.25,
-   "SOL": -0.1
+   "SOL": -0.23
   }
  },
  "setup_trades": [
+  {
+   "coin": "BTC",
+   "d": "2026-02-09",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "TP",
+   "ret": 2.23,
+   "exit_d": "2026-02-09"
+  },
   {
    "coin": "BTC",
    "d": "2026-06-09",
@@ -258,16 +268,6 @@
    "why": "stop",
    "ret": -7.87,
    "exit_d": "2026-12-05"
-  },
-  {
-   "coin": "SOL",
-   "d": "2025-11-06",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "TP",
-   "ret": 5.53,
-   "exit_d": "2025-11-07"
   },
   {
    "coin": "SOL",
