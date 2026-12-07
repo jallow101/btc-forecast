@@ -1,5 +1,5 @@
 {
- "made": "2026-12-06T09:29+00:00",
+ "made": "2026-12-07T00:35+00:00",
  "rules": {
   "tp_pct": 1.0,
   "sl": "below support, 0.8-2.0%",
@@ -118,18 +118,18 @@
  },
  "period": {
   "BTC": [
-   "2025-11-09",
-   "2026-12-06",
+   "2025-11-10",
+   "2026-12-07",
    391
   ],
   "ETH": [
-   "2025-11-09",
-   "2026-12-06",
+   "2025-11-10",
+   "2026-12-07",
    391
   ],
   "SOL": [
-   "2025-11-09",
-   "2026-12-06",
+   "2025-11-10",
+   "2026-12-07",
    391
   ]
  },
@@ -359,14 +359,14 @@
      {
       "coin": "SOL",
       "t": "2026-11-21 22:15",
-      "exit_t": "2026-12-06 00:00",
+      "exit_t": "2026-12-07 00:00",
       "ret_pct": -2.0,
       "why": "SL"
      },
      {
       "coin": "ETH",
       "t": "2026-11-21 22:45",
-      "exit_t": "2026-12-06 00:00",
+      "exit_t": "2026-12-07 00:00",
       "ret_pct": -2.0,
       "why": "SL"
      }
@@ -3247,49 +3247,49 @@
   "all": {
    "n": 9000,
    "per_day": 23.02,
-   "win": 53.7,
-   "avg_net_pct": -0.222,
-   "total_net_pct": -1997.8,
-   "max_dd_pct": 2004.5,
+   "win": 53.9,
+   "avg_net_pct": -0.214,
+   "total_net_pct": -1929.0,
+   "max_dd_pct": 1931.6,
    "avg_sl_pct": 1.5
   },
   "Asia": {
-   "n": 3006,
-   "per_day": 7.69,
-   "win": 54.5,
-   "avg_net_pct": -0.213,
-   "total_net_pct": -640.9,
-   "max_dd_pct": 646.0,
+   "n": 3003,
+   "per_day": 7.68,
+   "win": 54.8,
+   "avg_net_pct": -0.207,
+   "total_net_pct": -621.1,
+   "max_dd_pct": 623.4,
    "avg_sl_pct": 1.5
   },
   "Europe": {
-   "n": 1860,
-   "per_day": 4.76,
-   "win": 52.5,
-   "avg_net_pct": -0.255,
-   "total_net_pct": -473.6,
-   "max_dd_pct": 482.6,
+   "n": 1880,
+   "per_day": 4.81,
+   "win": 54.3,
+   "avg_net_pct": -0.217,
+   "total_net_pct": -408.5,
+   "max_dd_pct": 413.8,
    "avg_sl_pct": 1.5
   },
   "US": {
-   "n": 3008,
-   "per_day": 7.69,
-   "win": 54.7,
-   "avg_net_pct": -0.182,
-   "total_net_pct": -546.9,
-   "max_dd_pct": 555.8,
+   "n": 2960,
+   "per_day": 7.57,
+   "win": 52.5,
+   "avg_net_pct": -0.233,
+   "total_net_pct": -690.6,
+   "max_dd_pct": 691.9,
    "avg_sl_pct": 1.5
   },
   "Late": {
-   "n": 1126,
-   "per_day": 2.88,
-   "win": 51.0,
-   "avg_net_pct": -0.299,
-   "total_net_pct": -336.4,
-   "max_dd_pct": 337.2,
+   "n": 1157,
+   "per_day": 2.96,
+   "win": 54.5,
+   "avg_net_pct": -0.181,
+   "total_net_pct": -208.9,
+   "max_dd_pct": 213.5,
    "avg_sl_pct": 1.5
   }
  },
  "pick": "I_C+asia+capitulation",
- "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.22%)"
+ "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.21%)"
 }
