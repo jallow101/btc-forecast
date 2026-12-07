@@ -154,68 +154,60 @@
    "plan": "Buy $450 SOL spot (3 of 3)."
   },
   {
-   "id": "exit-btc-56200",
+   "id": "exit-btc-49700",
    "coin": "BTC",
    "dir": "up",
-   "price": 56200,
-   "title": "EXIT 1/3: BTC $56.2k (≈ +$700 level)",
-   "plan": "Sell 1/3 BTC spot + HALF the perp."
+   "price": 49700,
+   "title": "PERP EXIT: BTC $49.7k (1h liquidity)",
+   "plan": "Close the 2x perp here (cuts leverage before the bear-rally top)."
   },
   {
-   "id": "exit-btc-57400",
+   "id": "exit-btc-55500",
    "coin": "BTC",
    "dir": "up",
-   "price": 57400,
-   "title": "EXIT 2/3: BTC $57.4k (main cluster)",
-   "plan": "Sell next 1/3 BTC spot + the REST of the perp."
+   "price": 55500,
+   "title": "SELL 1/3 BTC spot: $55.5k (4h cluster, old breakdown)",
+   "plan": "Bear-market rally zone. Sell 1/3 only if price is still under the daily MA25 (~$59.6k)."
   },
   {
-   "id": "exit-btc-58600",
+   "id": "exit-btc-57800",
    "coin": "BTC",
    "dir": "up",
-   "price": 58600,
-   "title": "EXIT 3/3: BTC $58.6k",
-   "plan": "Sell the last 1/3 - or hold for $59.5k only if no weakness signal (4h RSI>70, rejection wick, long/short >4)."
+   "price": 57800,
+   "title": "SELL 2nd 1/3 BTC spot: $57.8-58k (biggest 4h cluster)",
+   "plan": "Sell if 4h RSI > 70, rejection wick or long/short back above 3.5. Keep last 1/3 long-term."
   },
   {
-   "id": "exit-btc-59500",
+   "id": "exit-eth-1668",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1668,
+   "title": "SELL 1/3 ETH: $1,668 (4h cluster)",
+   "plan": "Sell 1/3 of the 1.97 ETH (~0.66) if ETH is still below its daily MA25 (~$1,690)."
+  },
+  {
+   "id": "exit-eth-1746",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1746,
+   "title": "SELL 2nd 1/3 ETH: $1,727-1,765 (biggest 4h clusters)",
+   "plan": "Sell the next 0.66 ETH. Keep the last third long-term."
+  },
+  {
+   "id": "rebuy-btc-45500",
    "coin": "BTC",
-   "dir": "up",
-   "price": 59500,
-   "title": "BTC $59.5k (≈ +$1,000 level)",
-   "plan": "Anything left: sell."
+   "dir": "down",
+   "price": 45500,
+   "title": "REBUY zone: BTC $45.5k (retest / higher low)",
+   "plan": "If you sold any BTC higher: buy it back here in two halves ($45.5k and $44k)."
   },
   {
-   "id": "exit-eth-1700",
+   "id": "rebuy-eth-1440",
    "coin": "ETH",
-   "dir": "up",
-   "price": 1700,
-   "title": "EXIT 1/3: ETH $1,700",
-   "plan": "Sell 1/3 ETH."
-  },
-  {
-   "id": "exit-eth-1730",
-   "coin": "ETH",
-   "dir": "up",
-   "price": 1730,
-   "title": "EXIT 2/3: ETH $1,730 (biggest 1h cluster)",
-   "plan": "Sell next 1/3 ETH."
-  },
-  {
-   "id": "exit-eth-1765",
-   "coin": "ETH",
-   "dir": "up",
-   "price": 1765,
-   "title": "EXIT 3/3: ETH $1,765",
-   "plan": "Sell last 1/3 - or hold for $1,800 only if no weakness signal."
-  },
-  {
-   "id": "exit-eth-1800",
-   "coin": "ETH",
-   "dir": "up",
-   "price": 1800,
-   "title": "ETH $1,800",
-   "plan": "Anything left: sell."
+   "dir": "down",
+   "price": 1440,
+   "title": "REBUY zone: ETH $1,420-1,450 (retest)",
+   "plan": "If you sold ETH higher: buy back half here, half at $1,300."
   }
  ]
 }
