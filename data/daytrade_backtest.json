@@ -1,5 +1,5 @@
 {
- "made": "2026-12-09T00:34+00:00",
+ "made": "2026-12-09T13:38+00:00",
  "rules": {
   "tp_pct": 1.0,
   "sl": "below support, 0.8-2.0%",
@@ -136,25 +136,25 @@
  "results": {
   "structure": {
    "A_rsi_hook_only": {
-    "n": 2097,
+    "n": 2094,
     "per_day": 5.36,
     "win": 52.7,
-    "avg_net_pct": -0.241,
-    "total_net_pct": -504.7,
-    "max_dd_pct": 506.1,
+    "avg_net_pct": -0.24,
+    "total_net_pct": -502.6,
+    "max_dd_pct": 505.0,
     "avg_sl_pct": 1.46,
     "ci90_avg_pct": [
      -0.284,
-     -0.2
+     -0.196
     ],
     "by_session": {
      "Asia": {
-      "n": 660,
-      "per_day": 1.69,
-      "win": 55.6,
-      "avg_net_pct": -0.179,
-      "total_net_pct": -118.1,
-      "max_dd_pct": 117.3,
+      "n": 664,
+      "per_day": 1.7,
+      "win": 55.7,
+      "avg_net_pct": -0.176,
+      "total_net_pct": -116.7,
+      "max_dd_pct": 116.8,
       "avg_sl_pct": 1.42
      },
      "Europe": {
@@ -176,88 +176,60 @@
       "avg_sl_pct": 1.49
      },
      "US": {
-      "n": 835,
-      "per_day": 2.14,
-      "win": 51.9,
-      "avg_net_pct": -0.255,
-      "total_net_pct": -212.7,
-      "max_dd_pct": 222.4,
+      "n": 828,
+      "per_day": 2.12,
+      "win": 51.8,
+      "avg_net_pct": -0.256,
+      "total_net_pct": -211.9,
+      "max_dd_pct": 221.8,
       "avg_sl_pct": 1.48
      }
     },
     "by_coin": {
      "BTC": {
-      "n": 587,
+      "n": 586,
       "per_day": 1.5,
-      "win": 51.1,
-      "avg_net_pct": -0.189,
-      "total_net_pct": -110.8,
+      "win": 51.2,
+      "avg_net_pct": -0.187,
+      "total_net_pct": -109.8,
       "max_dd_pct": 113.0,
       "avg_sl_pct": 1.43
      },
      "ETH": {
-      "n": 728,
+      "n": 727,
       "per_day": 1.86,
-      "win": 54.0,
+      "win": 53.9,
       "avg_net_pct": -0.228,
-      "total_net_pct": -165.9,
-      "max_dd_pct": 166.7,
+      "total_net_pct": -165.8,
+      "max_dd_pct": 165.4,
       "avg_sl_pct": 1.47
      },
      "SOL": {
-      "n": 782,
+      "n": 781,
       "per_day": 2.0,
-      "win": 52.7,
+      "win": 52.8,
       "avg_net_pct": -0.291,
-      "total_net_pct": -228.0,
+      "total_net_pct": -227.0,
       "max_dd_pct": 228.6,
       "avg_sl_pct": 1.47
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 1026,
-     "usd_total": -3962.0,
-     "usd_per_day": -10.6,
+     "trades": 1030,
+     "usd_total": -4069.0,
+     "usd_per_day": -10.4,
      "goal_per_day": 50,
-     "days_goal_met": 13.6,
-     "red_days": 52.5,
+     "days_goal_met": 12.2,
+     "red_days": 49.7,
      "worst_day": -100.0,
-     "max_dd_usd": 3907.0
+     "max_dd_usd": 4022.0
     },
     "halves_avg_pct": [
-     -0.251,
-     -0.229
+     -0.253,
+     -0.225
     ],
     "recent": [
-     {
-      "coin": "SOL",
-      "t": "2026-11-20 10:00",
-      "exit_t": "2026-11-20 12:00",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-11-20 12:15",
-      "exit_t": "2026-11-20 13:30",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "ETH",
-      "t": "2026-11-20 12:15",
-      "exit_t": "2026-11-20 15:15",
-      "ret_pct": -2.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-11-20 13:45",
-      "exit_t": "2026-11-20 15:00",
-      "ret_pct": -2.0,
-      "why": "SL"
-     },
      {
       "coin": "SOL",
       "t": "2026-11-20 15:45",
@@ -273,13 +245,6 @@
       "why": "SL"
      },
      {
-      "coin": "ETH",
-      "t": "2026-11-20 16:30",
-      "exit_t": "2026-11-20 18:45",
-      "ret_pct": -2.0,
-      "why": "SL"
-     },
-     {
       "coin": "SOL",
       "t": "2026-11-20 16:30",
       "exit_t": "2026-11-20 19:15",
@@ -288,13 +253,20 @@
      },
      {
       "coin": "ETH",
+      "t": "2026-11-20 16:30",
+      "exit_t": "2026-11-20 18:45",
+      "ret_pct": -2.0,
+      "why": "SL"
+     },
+     {
+      "coin": "BTC",
       "t": "2026-11-20 19:15",
       "exit_t": "2026-11-20 19:30",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "BTC",
+      "coin": "ETH",
       "t": "2026-11-20 19:15",
       "exit_t": "2026-11-20 19:30",
       "ret_pct": 0.8,
@@ -329,18 +301,18 @@
       "why": "TP"
      },
      {
-      "coin": "ETH",
-      "t": "2026-11-21 05:00",
-      "exit_t": "2026-11-21 06:30",
-      "ret_pct": 0.8,
-      "why": "TP"
-     },
-     {
       "coin": "BTC",
       "t": "2026-11-21 05:00",
       "exit_t": "2026-11-21 06:15",
       "ret_pct": -2.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-11-21 05:00",
+      "exit_t": "2026-11-21 06:30",
+      "ret_pct": 0.8,
+      "why": "TP"
      },
      {
       "coin": "BTC",
@@ -369,29 +341,57 @@
       "exit_t": "2026-12-09 00:00",
       "ret_pct": -2.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:00",
+      "exit_t": "2026-12-09 03:15",
+      "ret_pct": -1.09,
+      "why": "SL"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:00",
+      "exit_t": "2026-12-09 06:15",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "BTC",
+      "t": "2026-12-09 03:30",
+      "exit_t": "2026-12-09 05:15",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:30",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    },
    "B_core": {
-    "n": 1084,
+    "n": 1083,
     "per_day": 2.77,
     "win": 42.0,
-    "avg_net_pct": -0.235,
-    "total_net_pct": -254.3,
-    "max_dd_pct": 254.1,
+    "avg_net_pct": -0.234,
+    "total_net_pct": -253.4,
+    "max_dd_pct": 254.7,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.278,
-     -0.189
+     -0.28,
+     -0.191
     ],
     "by_session": {
      "Asia": {
-      "n": 381,
-      "per_day": 0.97,
-      "win": 43.0,
-      "avg_net_pct": -0.224,
-      "total_net_pct": -85.4,
-      "max_dd_pct": 89.8,
+      "n": 384,
+      "per_day": 0.98,
+      "win": 43.2,
+      "avg_net_pct": -0.221,
+      "total_net_pct": -84.9,
+      "max_dd_pct": 90.1,
       "avg_sl_pct": 0.81
      },
      "Europe": {
@@ -413,81 +413,60 @@
       "avg_sl_pct": 0.81
      },
      "US": {
-      "n": 372,
-      "per_day": 0.95,
+      "n": 368,
+      "per_day": 0.94,
       "win": 42.7,
-      "avg_net_pct": -0.21,
-      "total_net_pct": -78.0,
-      "max_dd_pct": 77.0,
+      "avg_net_pct": -0.211,
+      "total_net_pct": -77.6,
+      "max_dd_pct": 77.5,
       "avg_sl_pct": 0.81
      }
     },
     "by_coin": {
      "BTC": {
-      "n": 321,
+      "n": 320,
       "per_day": 0.82,
-      "win": 40.8,
-      "avg_net_pct": -0.234,
-      "total_net_pct": -75.0,
-      "max_dd_pct": 74.8,
+      "win": 40.9,
+      "avg_net_pct": -0.231,
+      "total_net_pct": -74.0,
+      "max_dd_pct": 74.5,
       "avg_sl_pct": 0.81
      },
      "ETH": {
       "n": 355,
       "per_day": 0.91,
-      "win": 43.7,
-      "avg_net_pct": -0.207,
-      "total_net_pct": -73.6,
+      "win": 43.4,
+      "avg_net_pct": -0.213,
+      "total_net_pct": -75.5,
       "max_dd_pct": 83.1,
       "avg_sl_pct": 0.81
      },
      "SOL": {
       "n": 408,
       "per_day": 1.04,
-      "win": 41.4,
-      "avg_net_pct": -0.259,
-      "total_net_pct": -105.7,
-      "max_dd_pct": 105.5,
+      "win": 41.7,
+      "avg_net_pct": -0.255,
+      "total_net_pct": -103.9,
+      "max_dd_pct": 104.7,
       "avg_sl_pct": 0.81
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 674,
-     "usd_total": -3491.0,
+     "trades": 666,
+     "usd_total": -3651.0,
      "usd_per_day": -9.3,
      "goal_per_day": 50,
-     "days_goal_met": 3.7,
-     "red_days": 49.6,
+     "days_goal_met": 3.6,
+     "red_days": 48.0,
      "worst_day": -53.0,
-     "max_dd_usd": 3546.0
+     "max_dd_usd": 3679.0
     },
     "halves_avg_pct": [
-     -0.22,
-     -0.249
+     -0.215,
+     -0.255
     ],
     "recent": [
-     {
-      "coin": "ETH",
-      "t": "2026-11-18 10:45",
-      "exit_t": "2026-11-18 12:30",
-      "ret_pct": -1.06,
-      "why": "SL"
-     },
-     {
-      "coin": "BTC",
-      "t": "2026-11-18 11:30",
-      "exit_t": "2026-11-18 14:30",
-      "ret_pct": -1.04,
-      "why": "SL"
-     },
-     {
-      "coin": "ETH",
-      "t": "2026-11-18 13:00",
-      "exit_t": "2026-11-18 14:30",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
      {
       "coin": "BTC",
       "t": "2026-11-18 14:45",
@@ -531,16 +510,16 @@
       "why": "SL"
      },
      {
-      "coin": "SOL",
+      "coin": "ETH",
       "t": "2026-11-19 22:00",
-      "exit_t": "2026-11-19 22:30",
+      "exit_t": "2026-11-19 22:45",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "ETH",
+      "coin": "SOL",
       "t": "2026-11-19 22:00",
-      "exit_t": "2026-11-19 22:45",
+      "exit_t": "2026-11-19 22:30",
       "ret_pct": 0.8,
       "why": "TP"
      },
@@ -606,28 +585,49 @@
       "exit_t": "2026-11-21 07:00",
       "ret_pct": 0.8,
       "why": "TP"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:00",
+      "exit_t": "2026-12-09 03:15",
+      "ret_pct": -1.09,
+      "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:30",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    },
    "C_core+not_falling": {
-    "n": 420,
-    "per_day": 1.07,
-    "win": 45.5,
-    "avg_net_pct": -0.168,
-    "total_net_pct": -70.7,
+    "n": 421,
+    "per_day": 1.08,
+    "win": 45.6,
+    "avg_net_pct": -0.166,
+    "total_net_pct": -69.9,
     "max_dd_pct": 71.5,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.241,
+     -0.237,
      -0.096
     ],
     "by_session": {
      "Asia": {
-      "n": 123,
-      "per_day": 0.31,
-      "win": 54.5,
-      "avg_net_pct": -0.013,
-      "total_net_pct": -1.6,
+      "n": 125,
+      "per_day": 0.32,
+      "win": 55.2,
+      "avg_net_pct": 0.0,
+      "total_net_pct": 0.0,
       "max_dd_pct": 11.8,
       "avg_sl_pct": 0.81
      },
@@ -650,12 +650,12 @@
       "avg_sl_pct": 0.82
      },
      "US": {
-      "n": 169,
+      "n": 168,
       "per_day": 0.43,
-      "win": 46.7,
-      "avg_net_pct": -0.135,
-      "total_net_pct": -22.9,
-      "max_dd_pct": 27.3,
+      "win": 46.4,
+      "avg_net_pct": -0.141,
+      "total_net_pct": -23.7,
+      "max_dd_pct": 28.1,
       "avg_sl_pct": 0.81
      }
     },
@@ -679,45 +679,31 @@
       "avg_sl_pct": 0.81
      },
      "SOL": {
-      "n": 157,
+      "n": 158,
       "per_day": 0.4,
-      "win": 46.5,
-      "avg_net_pct": -0.162,
-      "total_net_pct": -25.5,
+      "win": 46.8,
+      "avg_net_pct": -0.156,
+      "total_net_pct": -24.7,
       "max_dd_pct": 30.8,
       "avg_sl_pct": 0.81
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 363,
-     "usd_total": -1371.0,
-     "usd_per_day": -3.7,
+     "trades": 364,
+     "usd_total": -1306.0,
+     "usd_per_day": -3.4,
      "goal_per_day": 50,
-     "days_goal_met": 1.6,
-     "red_days": 32.9,
+     "days_goal_met": 1.5,
+     "red_days": 31.4,
      "worst_day": -52.0,
-     "max_dd_usd": 1527.0
+     "max_dd_usd": 1481.0
     },
     "halves_avg_pct": [
-     -0.104,
-     -0.225
+     -0.092,
+     -0.239
     ],
     "recent": [
-     {
-      "coin": "SOL",
-      "t": "2026-11-01 20:30",
-      "exit_t": "2026-11-01 22:15",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-11-01 23:00",
-      "exit_t": "2026-11-02 01:00",
-      "ret_pct": 0.8,
-      "why": "TP"
-     },
      {
       "coin": "ETH",
       "t": "2026-11-02 19:45",
@@ -843,28 +829,42 @@
       "exit_t": "2026-11-20 14:30",
       "ret_pct": -1.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    },
    "D_C+asia": {
-    "n": 129,
-    "per_day": 0.33,
-    "win": 52.7,
-    "avg_net_pct": -0.045,
-    "total_net_pct": -5.8,
+    "n": 131,
+    "per_day": 0.34,
+    "win": 53.4,
+    "avg_net_pct": -0.032,
+    "total_net_pct": -4.2,
     "max_dd_pct": 12.0,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.178,
-     0.086
+     -0.166,
+     0.096
     ],
     "by_session": {
      "Asia": {
-      "n": 129,
-      "per_day": 0.33,
-      "win": 52.7,
-      "avg_net_pct": -0.045,
-      "total_net_pct": -5.8,
+      "n": 131,
+      "per_day": 0.34,
+      "win": 53.4,
+      "avg_net_pct": -0.032,
+      "total_net_pct": -4.2,
       "max_dd_pct": 12.0,
       "avg_sl_pct": 0.81
      }
@@ -880,51 +880,44 @@
       "avg_sl_pct": 0.81
      },
      "ETH": {
-      "n": 36,
+      "n": 37,
       "per_day": 0.09,
-      "win": 55.6,
-      "avg_net_pct": -0.001,
-      "total_net_pct": -0.0,
+      "win": 56.8,
+      "avg_net_pct": 0.02,
+      "total_net_pct": 0.8,
       "max_dd_pct": 4.4,
       "avg_sl_pct": 0.8
      },
      "SOL": {
-      "n": 52,
-      "per_day": 0.13,
-      "win": 57.7,
-      "avg_net_pct": 0.032,
-      "total_net_pct": 1.7,
+      "n": 53,
+      "per_day": 0.14,
+      "win": 58.5,
+      "avg_net_pct": 0.046,
+      "total_net_pct": 2.5,
       "max_dd_pct": 6.5,
       "avg_sl_pct": 0.81
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 120,
-     "usd_total": -234.0,
-     "usd_per_day": -0.6,
+     "trades": 122,
+     "usd_total": -194.0,
+     "usd_per_day": -0.5,
      "goal_per_day": 50,
      "days_goal_met": 0.0,
-     "red_days": 12.7,
+     "red_days": 12.1,
      "worst_day": -51.0,
      "max_dd_usd": 279.0
     },
     "halves_avg_pct": [
-     -0.065,
+     -0.035,
      -0.03
     ],
     "recent": [
      {
       "coin": "SOL",
-      "t": "2026-10-06 06:30",
-      "exit_t": "2026-10-06 13:30",
-      "ret_pct": 0.8,
-      "why": "TP"
-     },
-     {
-      "coin": "ETH",
-      "t": "2026-10-06 06:45",
-      "exit_t": "2026-10-07 01:45",
+      "t": "2026-10-08 05:00",
+      "exit_t": "2026-10-08 10:15",
       "ret_pct": -1.0,
       "why": "SL"
      },
@@ -932,13 +925,6 @@
       "coin": "BTC",
       "t": "2026-10-08 05:00",
       "exit_t": "2026-10-08 12:45",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-10-08 05:00",
-      "exit_t": "2026-10-08 10:15",
       "ret_pct": -1.0,
       "why": "SL"
      },
@@ -964,17 +950,17 @@
       "why": "SL"
      },
      {
-      "coin": "SOL",
-      "t": "2026-10-22 04:45",
-      "exit_t": "2026-10-22 05:45",
-      "ret_pct": -1.01,
-      "why": "SL"
-     },
-     {
       "coin": "BTC",
       "t": "2026-10-22 04:45",
       "exit_t": "2026-10-22 07:15",
       "ret_pct": -1.0,
+      "why": "SL"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-10-22 04:45",
+      "exit_t": "2026-10-22 05:45",
+      "ret_pct": -1.01,
       "why": "SL"
      },
      {
@@ -1006,16 +992,16 @@
       "why": "TP"
      },
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "t": "2026-10-30 02:15",
-      "exit_t": "2026-10-30 03:45",
+      "exit_t": "2026-10-30 03:30",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "BTC",
+      "coin": "ETH",
       "t": "2026-10-30 02:15",
-      "exit_t": "2026-10-30 03:30",
+      "exit_t": "2026-10-30 03:45",
       "ret_pct": 0.8,
       "why": "TP"
      },
@@ -1027,16 +1013,16 @@
       "why": "SL"
      },
      {
-      "coin": "BTC",
+      "coin": "ETH",
       "t": "2026-11-04 03:45",
-      "exit_t": "2026-11-04 04:45",
+      "exit_t": "2026-11-04 04:00",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "t": "2026-11-04 03:45",
-      "exit_t": "2026-11-04 04:00",
+      "exit_t": "2026-11-04 04:45",
       "ret_pct": 0.8,
       "why": "TP"
      },
@@ -1053,6 +1039,20 @@
       "exit_t": "2026-11-20 04:00",
       "ret_pct": -1.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    },
@@ -1066,7 +1066,7 @@
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
      -0.363,
-     -0.031
+     -0.032
     ],
     "by_session": {
      "Asia": {
@@ -1302,8 +1302,8 @@
     "max_dd_pct": 26.9,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.193,
-     0.0
+     -0.194,
+     0.002
     ],
     "by_session": {
      "Asia": {
@@ -1531,24 +1531,24 @@
     ]
    },
    "G_C+magnet": {
-    "n": 418,
+    "n": 419,
     "per_day": 1.07,
-    "win": 45.5,
-    "avg_net_pct": -0.169,
-    "total_net_pct": -70.5,
+    "win": 45.6,
+    "avg_net_pct": -0.166,
+    "total_net_pct": -69.7,
     "max_dd_pct": 71.3,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.243,
-     -0.097
+     -0.236,
+     -0.094
     ],
     "by_session": {
      "Asia": {
-      "n": 123,
-      "per_day": 0.31,
-      "win": 54.5,
-      "avg_net_pct": -0.013,
-      "total_net_pct": -1.6,
+      "n": 125,
+      "per_day": 0.32,
+      "win": 55.2,
+      "avg_net_pct": 0.0,
+      "total_net_pct": 0.0,
       "max_dd_pct": 11.8,
       "avg_sl_pct": 0.81
      },
@@ -1571,12 +1571,12 @@
       "avg_sl_pct": 0.82
      },
      "US": {
-      "n": 168,
+      "n": 167,
       "per_day": 0.43,
-      "win": 46.4,
-      "avg_net_pct": -0.141,
-      "total_net_pct": -23.7,
-      "max_dd_pct": 28.1,
+      "win": 46.1,
+      "avg_net_pct": -0.147,
+      "total_net_pct": -24.5,
+      "max_dd_pct": 28.9,
       "avg_sl_pct": 0.81
      }
     },
@@ -1600,45 +1600,31 @@
       "avg_sl_pct": 0.81
      },
      "SOL": {
-      "n": 157,
+      "n": 158,
       "per_day": 0.4,
-      "win": 46.5,
-      "avg_net_pct": -0.162,
-      "total_net_pct": -25.5,
+      "win": 46.8,
+      "avg_net_pct": -0.156,
+      "total_net_pct": -24.7,
       "max_dd_pct": 30.8,
       "avg_sl_pct": 0.81
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 361,
-     "usd_total": -1366.0,
-     "usd_per_day": -3.7,
+     "trades": 362,
+     "usd_total": -1350.0,
+     "usd_per_day": -3.5,
      "goal_per_day": 50,
-     "days_goal_met": 1.6,
-     "red_days": 32.9,
-     "worst_day": -52.0,
-     "max_dd_usd": 1502.0
+     "days_goal_met": 1.5,
+     "red_days": 31.4,
+     "worst_day": -53.0,
+     "max_dd_usd": 1505.0
     },
     "halves_avg_pct": [
-     -0.104,
-     -0.225
+     -0.091,
+     -0.239
     ],
     "recent": [
-     {
-      "coin": "SOL",
-      "t": "2026-11-01 20:30",
-      "exit_t": "2026-11-01 22:15",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-11-01 23:00",
-      "exit_t": "2026-11-02 01:00",
-      "ret_pct": 0.8,
-      "why": "TP"
-     },
      {
       "coin": "ETH",
       "t": "2026-11-02 19:45",
@@ -1764,6 +1750,20 @@
       "exit_t": "2026-11-20 14:30",
       "ret_pct": -1.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    },
@@ -1776,7 +1776,7 @@
     "max_dd_pct": 7.9,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.677,
+     -0.674,
      -0.026
     ],
     "by_session": {
@@ -2188,24 +2188,24 @@
     ]
    },
    "J_C+asia+magnet": {
-    "n": 129,
-    "per_day": 0.33,
-    "win": 52.7,
-    "avg_net_pct": -0.045,
-    "total_net_pct": -5.8,
+    "n": 131,
+    "per_day": 0.34,
+    "win": 53.4,
+    "avg_net_pct": -0.032,
+    "total_net_pct": -4.2,
     "max_dd_pct": 12.0,
     "avg_sl_pct": 0.81,
     "ci90_avg_pct": [
-     -0.17,
-     0.091
+     -0.166,
+     0.095
     ],
     "by_session": {
      "Asia": {
-      "n": 129,
-      "per_day": 0.33,
-      "win": 52.7,
-      "avg_net_pct": -0.045,
-      "total_net_pct": -5.8,
+      "n": 131,
+      "per_day": 0.34,
+      "win": 53.4,
+      "avg_net_pct": -0.032,
+      "total_net_pct": -4.2,
       "max_dd_pct": 12.0,
       "avg_sl_pct": 0.81
      }
@@ -2221,51 +2221,44 @@
       "avg_sl_pct": 0.81
      },
      "ETH": {
-      "n": 36,
+      "n": 37,
       "per_day": 0.09,
-      "win": 55.6,
-      "avg_net_pct": -0.001,
-      "total_net_pct": -0.0,
+      "win": 56.8,
+      "avg_net_pct": 0.02,
+      "total_net_pct": 0.8,
       "max_dd_pct": 4.4,
       "avg_sl_pct": 0.8
      },
      "SOL": {
-      "n": 52,
-      "per_day": 0.13,
-      "win": 57.7,
-      "avg_net_pct": 0.032,
-      "total_net_pct": 1.7,
+      "n": 53,
+      "per_day": 0.14,
+      "win": 58.5,
+      "avg_net_pct": 0.046,
+      "total_net_pct": 2.5,
       "max_dd_pct": 6.5,
       "avg_sl_pct": 0.81
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 120,
-     "usd_total": -234.0,
-     "usd_per_day": -0.6,
+     "trades": 122,
+     "usd_total": -194.0,
+     "usd_per_day": -0.5,
      "goal_per_day": 50,
      "days_goal_met": 0.0,
-     "red_days": 12.7,
+     "red_days": 12.1,
      "worst_day": -51.0,
      "max_dd_usd": 279.0
     },
     "halves_avg_pct": [
-     -0.065,
+     -0.035,
      -0.03
     ],
     "recent": [
      {
       "coin": "SOL",
-      "t": "2026-10-06 06:30",
-      "exit_t": "2026-10-06 13:30",
-      "ret_pct": 0.8,
-      "why": "TP"
-     },
-     {
-      "coin": "ETH",
-      "t": "2026-10-06 06:45",
-      "exit_t": "2026-10-07 01:45",
+      "t": "2026-10-08 05:00",
+      "exit_t": "2026-10-08 10:15",
       "ret_pct": -1.0,
       "why": "SL"
      },
@@ -2273,13 +2266,6 @@
       "coin": "BTC",
       "t": "2026-10-08 05:00",
       "exit_t": "2026-10-08 12:45",
-      "ret_pct": -1.0,
-      "why": "SL"
-     },
-     {
-      "coin": "SOL",
-      "t": "2026-10-08 05:00",
-      "exit_t": "2026-10-08 10:15",
       "ret_pct": -1.0,
       "why": "SL"
      },
@@ -2305,17 +2291,17 @@
       "why": "SL"
      },
      {
-      "coin": "SOL",
-      "t": "2026-10-22 04:45",
-      "exit_t": "2026-10-22 05:45",
-      "ret_pct": -1.01,
-      "why": "SL"
-     },
-     {
       "coin": "BTC",
       "t": "2026-10-22 04:45",
       "exit_t": "2026-10-22 07:15",
       "ret_pct": -1.0,
+      "why": "SL"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-10-22 04:45",
+      "exit_t": "2026-10-22 05:45",
+      "ret_pct": -1.01,
       "why": "SL"
      },
      {
@@ -2347,16 +2333,16 @@
       "why": "TP"
      },
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "t": "2026-10-30 02:15",
-      "exit_t": "2026-10-30 03:45",
+      "exit_t": "2026-10-30 03:30",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "BTC",
+      "coin": "ETH",
       "t": "2026-10-30 02:15",
-      "exit_t": "2026-10-30 03:30",
+      "exit_t": "2026-10-30 03:45",
       "ret_pct": 0.8,
       "why": "TP"
      },
@@ -2368,16 +2354,16 @@
       "why": "SL"
      },
      {
-      "coin": "BTC",
+      "coin": "ETH",
       "t": "2026-11-04 03:45",
-      "exit_t": "2026-11-04 04:45",
+      "exit_t": "2026-11-04 04:00",
       "ret_pct": 0.8,
       "why": "TP"
      },
      {
-      "coin": "ETH",
+      "coin": "BTC",
       "t": "2026-11-04 03:45",
-      "exit_t": "2026-11-04 04:00",
+      "exit_t": "2026-11-04 04:45",
       "ret_pct": 0.8,
       "why": "TP"
      },
@@ -2394,31 +2380,45 @@
       "exit_t": "2026-11-20 04:00",
       "ret_pct": -1.0,
       "why": "SL"
+     },
+     {
+      "coin": "ETH",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
+     },
+     {
+      "coin": "SOL",
+      "t": "2026-12-09 03:45",
+      "exit_t": "2026-12-09 07:00",
+      "ret_pct": 0.8,
+      "why": "TP"
      }
     ]
    }
   },
   "fixed": {
    "A_rsi_hook_only": {
-    "n": 2031,
+    "n": 2029,
     "per_day": 5.19,
     "win": 54.5,
-    "avg_net_pct": -0.261,
-    "total_net_pct": -529.3,
-    "max_dd_pct": 531.7,
+    "avg_net_pct": -0.259,
+    "total_net_pct": -525.9,
+    "max_dd_pct": 528.3,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.306,
+     -0.305,
      -0.216
     ],
     "by_session": {
      "Asia": {
-      "n": 636,
+      "n": 639,
       "per_day": 1.63,
-      "win": 58.2,
-      "avg_net_pct": -0.2,
-      "total_net_pct": -127.3,
-      "max_dd_pct": 126.4,
+      "win": 58.4,
+      "avg_net_pct": -0.195,
+      "total_net_pct": -124.9,
+      "max_dd_pct": 124.8,
       "avg_sl_pct": 1.5
      },
      "Europe": {
@@ -2440,12 +2440,12 @@
       "avg_sl_pct": 1.5
      },
      "US": {
-      "n": 807,
-      "per_day": 2.06,
-      "win": 51.8,
-      "avg_net_pct": -0.296,
-      "total_net_pct": -238.8,
-      "max_dd_pct": 243.6,
+      "n": 802,
+      "per_day": 2.05,
+      "win": 51.7,
+      "avg_net_pct": -0.297,
+      "total_net_pct": -237.8,
+      "max_dd_pct": 241.8,
       "avg_sl_pct": 1.5
      }
     },
@@ -2460,60 +2460,60 @@
       "avg_sl_pct": 1.5
      },
      "ETH": {
-      "n": 705,
+      "n": 703,
       "per_day": 1.8,
       "win": 56.0,
-      "avg_net_pct": -0.229,
-      "total_net_pct": -161.4,
-      "max_dd_pct": 162.2,
+      "avg_net_pct": -0.228,
+      "total_net_pct": -160.5,
+      "max_dd_pct": 160.4,
       "avg_sl_pct": 1.5
      },
      "SOL": {
       "n": 759,
       "per_day": 1.94,
-      "win": 54.4,
-      "avg_net_pct": -0.313,
-      "total_net_pct": -237.5,
+      "win": 54.5,
+      "avg_net_pct": -0.31,
+      "total_net_pct": -235.0,
       "max_dd_pct": 236.6,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 1018,
-     "usd_total": -5053.0,
-     "usd_per_day": -13.5,
+     "trades": 1007,
+     "usd_total": -5124.0,
+     "usd_per_day": -13.1,
      "goal_per_day": 50,
-     "days_goal_met": 11.5,
-     "red_days": 55.5,
+     "days_goal_met": 11.2,
+     "red_days": 52.6,
      "worst_day": -85.0,
-     "max_dd_usd": 5071.0
+     "max_dd_usd": 5119.0
     },
     "halves_avg_pct": [
-     -0.281,
-     -0.237
+     -0.284,
+     -0.228
     ]
    },
    "B_core": {
-    "n": 876,
+    "n": 874,
     "per_day": 2.24,
     "win": 56.1,
-    "avg_net_pct": -0.232,
-    "total_net_pct": -202.9,
-    "max_dd_pct": 206.2,
+    "avg_net_pct": -0.231,
+    "total_net_pct": -202.0,
+    "max_dd_pct": 205.3,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.297,
-     -0.165
+     -0.298,
+     -0.167
     ],
     "by_session": {
      "Asia": {
-      "n": 319,
+      "n": 321,
       "per_day": 0.82,
-      "win": 57.7,
-      "avg_net_pct": -0.207,
-      "total_net_pct": -65.9,
-      "max_dd_pct": 72.0,
+      "win": 57.9,
+      "avg_net_pct": -0.2,
+      "total_net_pct": -64.3,
+      "max_dd_pct": 71.2,
       "avg_sl_pct": 1.5
      },
      "Europe": {
@@ -2535,79 +2535,79 @@
       "avg_sl_pct": 1.5
      },
      "US": {
-      "n": 303,
-      "per_day": 0.77,
-      "win": 54.1,
-      "avg_net_pct": -0.259,
-      "total_net_pct": -78.4,
-      "max_dd_pct": 79.2,
+      "n": 299,
+      "per_day": 0.76,
+      "win": 53.8,
+      "avg_net_pct": -0.265,
+      "total_net_pct": -79.1,
+      "max_dd_pct": 78.2,
       "avg_sl_pct": 1.5
      }
     },
     "by_coin": {
      "BTC": {
-      "n": 260,
+      "n": 259,
       "per_day": 0.66,
-      "win": 53.8,
-      "avg_net_pct": -0.224,
-      "total_net_pct": -58.1,
+      "win": 53.7,
+      "avg_net_pct": -0.228,
+      "total_net_pct": -58.9,
       "max_dd_pct": 61.4,
       "avg_sl_pct": 1.5
      },
      "ETH": {
-      "n": 291,
+      "n": 290,
       "per_day": 0.74,
-      "win": 58.1,
-      "avg_net_pct": -0.206,
-      "total_net_pct": -60.0,
+      "win": 57.9,
+      "avg_net_pct": -0.21,
+      "total_net_pct": -60.8,
       "max_dd_pct": 72.5,
       "avg_sl_pct": 1.5
      },
      "SOL": {
       "n": 325,
       "per_day": 0.83,
-      "win": 56.0,
-      "avg_net_pct": -0.261,
-      "total_net_pct": -84.8,
-      "max_dd_pct": 83.9,
+      "win": 56.3,
+      "avg_net_pct": -0.253,
+      "total_net_pct": -82.3,
+      "max_dd_pct": 82.2,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
      "trades": 646,
-     "usd_total": -3617.0,
-     "usd_per_day": -9.6,
+     "usd_total": -3741.0,
+     "usd_per_day": -9.5,
      "goal_per_day": 50,
-     "days_goal_met": 7.5,
-     "red_days": 43.5,
+     "days_goal_met": 6.9,
+     "red_days": 41.8,
      "worst_day": -85.0,
-     "max_dd_usd": 3765.0
+     "max_dd_usd": 3869.0
     },
     "halves_avg_pct": [
-     -0.224,
-     -0.24
+     -0.218,
+     -0.246
     ]
    },
    "C_core+not_falling": {
-    "n": 395,
+    "n": 396,
     "per_day": 1.01,
-    "win": 57.5,
-    "avg_net_pct": -0.187,
-    "total_net_pct": -73.9,
+    "win": 57.6,
+    "avg_net_pct": -0.185,
+    "total_net_pct": -73.1,
     "max_dd_pct": 77.3,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.286,
-     -0.087
+     -0.285,
+     -0.086
     ],
     "by_session": {
      "Asia": {
-      "n": 117,
+      "n": 119,
       "per_day": 0.3,
-      "win": 65.8,
-      "avg_net_pct": -0.01,
-      "total_net_pct": -1.1,
+      "win": 66.4,
+      "avg_net_pct": 0.004,
+      "total_net_pct": 0.5,
       "max_dd_pct": 18.4,
       "avg_sl_pct": 1.5
      },
@@ -2630,12 +2630,12 @@
       "avg_sl_pct": 1.5
      },
      "US": {
-      "n": 157,
+      "n": 156,
       "per_day": 0.4,
-      "win": 58.6,
-      "avg_net_pct": -0.157,
-      "total_net_pct": -24.7,
-      "max_dd_pct": 26.3,
+      "win": 58.3,
+      "avg_net_pct": -0.163,
+      "total_net_pct": -25.5,
+      "max_dd_pct": 27.1,
       "avg_sl_pct": 1.5
      }
     },
@@ -2659,50 +2659,50 @@
       "avg_sl_pct": 1.5
      },
      "SOL": {
-      "n": 149,
+      "n": 150,
       "per_day": 0.38,
-      "win": 58.4,
-      "avg_net_pct": -0.195,
-      "total_net_pct": -29.1,
+      "win": 58.7,
+      "avg_net_pct": -0.188,
+      "total_net_pct": -28.3,
       "max_dd_pct": 30.8,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 353,
-     "usd_total": -1645.0,
-     "usd_per_day": -4.4,
+     "trades": 354,
+     "usd_total": -1672.0,
+     "usd_per_day": -4.3,
      "goal_per_day": 50,
-     "days_goal_met": 2.9,
-     "red_days": 27.8,
+     "days_goal_met": 2.8,
+     "red_days": 27.0,
      "worst_day": -85.0,
-     "max_dd_usd": 1769.0
+     "max_dd_usd": 1792.0
     },
     "halves_avg_pct": [
-     -0.137,
-     -0.233
+     -0.123,
+     -0.248
     ]
    },
    "D_C+asia": {
-    "n": 126,
-    "per_day": 0.32,
-    "win": 64.3,
-    "avg_net_pct": -0.051,
-    "total_net_pct": -6.4,
+    "n": 128,
+    "per_day": 0.33,
+    "win": 64.8,
+    "avg_net_pct": -0.038,
+    "total_net_pct": -4.8,
     "max_dd_pct": 19.3,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.22,
-     0.113
+     -0.202,
+     0.129
     ],
     "by_session": {
      "Asia": {
-      "n": 126,
-      "per_day": 0.32,
-      "win": 64.3,
-      "avg_net_pct": -0.051,
-      "total_net_pct": -6.4,
+      "n": 128,
+      "per_day": 0.33,
+      "win": 64.8,
+      "avg_net_pct": -0.038,
+      "total_net_pct": -4.8,
       "max_dd_pct": 19.3,
       "avg_sl_pct": 1.5
      }
@@ -2718,37 +2718,37 @@
       "avg_sl_pct": 1.5
      },
      "ETH": {
-      "n": 36,
+      "n": 37,
       "per_day": 0.09,
-      "win": 61.1,
-      "avg_net_pct": -0.139,
-      "total_net_pct": -5.0,
+      "win": 62.2,
+      "avg_net_pct": -0.114,
+      "total_net_pct": -4.2,
       "max_dd_pct": 9.4,
       "avg_sl_pct": 1.5
      },
      "SOL": {
-      "n": 50,
+      "n": 51,
       "per_day": 0.13,
-      "win": 70.0,
-      "avg_net_pct": 0.064,
-      "total_net_pct": 3.2,
+      "win": 70.6,
+      "avg_net_pct": 0.079,
+      "total_net_pct": 4.0,
       "max_dd_pct": 6.1,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 118,
-     "usd_total": -258.0,
-     "usd_per_day": -0.7,
+     "trades": 120,
+     "usd_total": -218.0,
+     "usd_per_day": -0.6,
      "goal_per_day": 50,
      "days_goal_met": 0.0,
-     "red_days": 10.0,
+     "red_days": 9.5,
      "worst_day": -85.0,
      "max_dd_usd": 332.0
     },
     "halves_avg_pct": [
-     -0.059,
+     -0.028,
      -0.045
     ]
    },
@@ -2761,8 +2761,8 @@
     "max_dd_pct": 20.1,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.517,
-     -0.034
+     -0.514,
+     -0.041
     ],
     "by_session": {
      "Asia": {
@@ -2856,8 +2856,8 @@
     "max_dd_pct": 36.1,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.267,
-     -0.004
+     -0.264,
+     -0.003
     ],
     "by_session": {
      "Asia": {
@@ -2943,24 +2943,24 @@
     ]
    },
    "G_C+magnet": {
-    "n": 393,
+    "n": 394,
     "per_day": 1.01,
-    "win": 57.5,
-    "avg_net_pct": -0.185,
-    "total_net_pct": -72.7,
+    "win": 57.6,
+    "avg_net_pct": -0.183,
+    "total_net_pct": -71.9,
     "max_dd_pct": 76.1,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.285,
-     -0.087
+     -0.283,
+     -0.085
     ],
     "by_session": {
      "Asia": {
-      "n": 117,
+      "n": 119,
       "per_day": 0.3,
-      "win": 65.8,
-      "avg_net_pct": -0.01,
-      "total_net_pct": -1.1,
+      "win": 66.4,
+      "avg_net_pct": 0.004,
+      "total_net_pct": 0.5,
       "max_dd_pct": 18.4,
       "avg_sl_pct": 1.5
      },
@@ -2983,12 +2983,12 @@
       "avg_sl_pct": 1.5
      },
      "US": {
-      "n": 156,
+      "n": 155,
       "per_day": 0.4,
-      "win": 58.3,
-      "avg_net_pct": -0.163,
-      "total_net_pct": -25.5,
-      "max_dd_pct": 27.1,
+      "win": 58.1,
+      "avg_net_pct": -0.17,
+      "total_net_pct": -26.3,
+      "max_dd_pct": 27.9,
       "avg_sl_pct": 1.5
      }
     },
@@ -3012,29 +3012,29 @@
       "avg_sl_pct": 1.5
      },
      "SOL": {
-      "n": 149,
+      "n": 150,
       "per_day": 0.38,
-      "win": 58.4,
-      "avg_net_pct": -0.195,
-      "total_net_pct": -29.1,
+      "win": 58.7,
+      "avg_net_pct": -0.188,
+      "total_net_pct": -28.3,
       "max_dd_pct": 30.8,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 351,
-     "usd_total": -1614.0,
-     "usd_per_day": -4.3,
+     "trades": 352,
+     "usd_total": -1641.0,
+     "usd_per_day": -4.2,
      "goal_per_day": 50,
-     "days_goal_met": 2.9,
-     "red_days": 27.5,
+     "days_goal_met": 2.8,
+     "red_days": 26.7,
      "worst_day": -85.0,
-     "max_dd_usd": 1719.0
+     "max_dd_usd": 1741.0
     },
     "halves_avg_pct": [
-     -0.132,
-     -0.233
+     -0.118,
+     -0.248
     ]
    },
    "H_C+asia+stretch": {
@@ -3114,7 +3114,7 @@
     "max_dd_pct": 4.6,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.084,
+     -0.074,
      0.381
     ],
     "by_session": {
@@ -3174,24 +3174,24 @@
     ]
    },
    "J_C+asia+magnet": {
-    "n": 126,
-    "per_day": 0.32,
-    "win": 64.3,
-    "avg_net_pct": -0.051,
-    "total_net_pct": -6.4,
+    "n": 128,
+    "per_day": 0.33,
+    "win": 64.8,
+    "avg_net_pct": -0.038,
+    "total_net_pct": -4.8,
     "max_dd_pct": 19.3,
     "avg_sl_pct": 1.5,
     "ci90_avg_pct": [
-     -0.231,
-     0.122
+     -0.208,
+     0.129
     ],
     "by_session": {
      "Asia": {
-      "n": 126,
-      "per_day": 0.32,
-      "win": 64.3,
-      "avg_net_pct": -0.051,
-      "total_net_pct": -6.4,
+      "n": 128,
+      "per_day": 0.33,
+      "win": 64.8,
+      "avg_net_pct": -0.038,
+      "total_net_pct": -4.8,
       "max_dd_pct": 19.3,
       "avg_sl_pct": 1.5
      }
@@ -3207,37 +3207,37 @@
       "avg_sl_pct": 1.5
      },
      "ETH": {
-      "n": 36,
+      "n": 37,
       "per_day": 0.09,
-      "win": 61.1,
-      "avg_net_pct": -0.139,
-      "total_net_pct": -5.0,
+      "win": 62.2,
+      "avg_net_pct": -0.114,
+      "total_net_pct": -4.2,
       "max_dd_pct": 9.4,
       "avg_sl_pct": 1.5
      },
      "SOL": {
-      "n": 50,
+      "n": 51,
       "per_day": 0.13,
-      "win": 70.0,
-      "avg_net_pct": 0.064,
-      "total_net_pct": 3.2,
+      "win": 70.6,
+      "avg_net_pct": 0.079,
+      "total_net_pct": 4.0,
       "max_dd_pct": 6.1,
       "avg_sl_pct": 1.5
      }
     },
     "portfolio": {
      "days": 391,
-     "trades": 118,
-     "usd_total": -258.0,
-     "usd_per_day": -0.7,
+     "trades": 120,
+     "usd_total": -218.0,
+     "usd_per_day": -0.6,
      "goal_per_day": 50,
      "days_goal_met": 0.0,
-     "red_days": 10.0,
+     "red_days": 9.5,
      "worst_day": -85.0,
      "max_dd_usd": 332.0
     },
     "halves_avg_pct": [
-     -0.059,
+     -0.028,
      -0.045
     ]
    }
@@ -3247,49 +3247,49 @@
   "all": {
    "n": 9000,
    "per_day": 23.02,
-   "win": 52.7,
-   "avg_net_pct": -0.246,
-   "total_net_pct": -2211.8,
-   "max_dd_pct": 2217.6,
+   "win": 53.4,
+   "avg_net_pct": -0.233,
+   "total_net_pct": -2101.0,
+   "max_dd_pct": 2107.6,
    "avg_sl_pct": 1.5
   },
   "Asia": {
-   "n": 3066,
-   "per_day": 7.84,
-   "win": 53.2,
-   "avg_net_pct": -0.249,
-   "total_net_pct": -763.4,
-   "max_dd_pct": 772.9,
+   "n": 2941,
+   "per_day": 7.52,
+   "win": 53.4,
+   "avg_net_pct": -0.244,
+   "total_net_pct": -717.4,
+   "max_dd_pct": 718.8,
    "avg_sl_pct": 1.5
   },
   "Europe": {
-   "n": 1820,
-   "per_day": 4.65,
-   "win": 52.5,
-   "avg_net_pct": -0.265,
-   "total_net_pct": -482.6,
-   "max_dd_pct": 490.5,
+   "n": 1911,
+   "per_day": 4.89,
+   "win": 52.9,
+   "avg_net_pct": -0.254,
+   "total_net_pct": -484.8,
+   "max_dd_pct": 495.0,
    "avg_sl_pct": 1.5
   },
   "US": {
-   "n": 2997,
-   "per_day": 7.66,
-   "win": 51.6,
-   "avg_net_pct": -0.253,
-   "total_net_pct": -759.5,
-   "max_dd_pct": 764.5,
+   "n": 3066,
+   "per_day": 7.84,
+   "win": 53.1,
+   "avg_net_pct": -0.224,
+   "total_net_pct": -687.3,
+   "max_dd_pct": 696.3,
    "avg_sl_pct": 1.5
   },
   "Late": {
-   "n": 1117,
-   "per_day": 2.86,
-   "win": 54.5,
-   "avg_net_pct": -0.185,
-   "total_net_pct": -206.3,
-   "max_dd_pct": 216.9,
+   "n": 1082,
+   "per_day": 2.77,
+   "win": 55.4,
+   "avg_net_pct": -0.196,
+   "total_net_pct": -211.6,
+   "max_dd_pct": 217.0,
    "avg_sl_pct": 1.5
   }
  },
  "pick": "I_C+asia+capitulation",
- "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.25%)"
+ "gate": "I_C+asia+capitulation: 55 trades in 391 days, 65.5% hit +1%, +0.20% per trade after fees (random -0.23%)"
 }

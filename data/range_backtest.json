@@ -1,5 +1,5 @@
 {
- "made": "2026-12-09T00:34+00:00",
+ "made": "2026-12-09T13:39+00:00",
  "period": {
   "BTC": [
    "2025-11-04",
@@ -15,90 +15,80 @@
   ]
  },
  "every_fill": {
-  "n": 605,
-  "avg_pct": -0.31,
-  "win_pct": 44,
+  "n": 602,
+  "avg_pct": -0.3,
+  "win_pct": 45,
   "tp_pct": 42,
-  "usd_total_2500": -4750,
+  "usd_total_2500": -4510,
   "by_exit": {
-   "not moving": 279,
+   "not moving": 277,
    "TP": 252,
-   "stop": 68,
+   "stop": 67,
    "3 days": 6
   },
   "by_coin": {
-   "BTC": -0.29,
-   "ETH": -0.43,
+   "BTC": -0.27,
+   "ETH": -0.41,
    "SOL": -0.22
   }
  },
  "setup_only": {
-  "n": 24,
-  "avg_pct": 0.47,
-  "win_pct": 54,
-  "tp_pct": 54,
-  "usd_total_2500": 284,
+  "n": 23,
+  "avg_pct": 0.38,
+  "win_pct": 52,
+  "tp_pct": 52,
+  "usd_total_2500": 217,
   "by_exit": {
-   "TP": 13,
+   "TP": 12,
    "not moving": 10,
    "stop": 1
   },
   "by_coin": {
-   "BTC": 0.34,
+   "BTC": 0.05,
    "ETH": 0.08,
    "SOL": 1.5
   },
   "ci90_avg_pct": [
-   -0.57,
-   1.51
+   -0.73,
+   1.36
   ]
  },
  "oversold_only": {
-  "n": 145,
-  "avg_pct": -0.3,
-  "win_pct": 43,
+  "n": 146,
+  "avg_pct": -0.28,
+  "win_pct": 44,
   "tp_pct": 42,
-  "usd_total_2500": -1080,
+  "usd_total_2500": -1022,
   "by_exit": {
-   "TP": 61,
+   "TP": 62,
    "not moving": 59,
    "stop": 23,
    "3 days": 2
   },
   "by_coin": {
    "BTC": -0.18,
-   "ETH": -0.75,
+   "ETH": -0.7,
    "SOL": 0.15
   }
  },
  "magnet_only": {
-  "n": 153,
-  "avg_pct": -0.19,
-  "win_pct": 42,
-  "tp_pct": 41,
-  "usd_total_2500": -744,
+  "n": 152,
+  "avg_pct": -0.21,
+  "win_pct": 41,
+  "tp_pct": 40,
+  "usd_total_2500": -812,
   "by_exit": {
    "not moving": 80,
-   "TP": 62,
+   "TP": 61,
    "stop": 11
   },
   "by_coin": {
-   "BTC": -0.24,
+   "BTC": -0.3,
    "ETH": -0.22,
    "SOL": -0.1
   }
  },
  "setup_trades": [
-  {
-   "coin": "BTC",
-   "d": "2025-11-05",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "TP",
-   "ret": 2.69,
-   "exit_d": "2025-11-05"
-  },
   {
    "coin": "BTC",
    "d": "2025-11-06",
