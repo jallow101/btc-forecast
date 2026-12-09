@@ -154,14 +154,6 @@
    "plan": "Buy $450 SOL spot (3 of 3)."
   },
   {
-   "id": "exit-btc-49700",
-   "coin": "BTC",
-   "dir": "up",
-   "price": 49700,
-   "title": "PERP EXIT: BTC $49.7k (1h liquidity)",
-   "plan": "Close the 2x perp here (cuts leverage before the bear-rally top)."
-  },
-  {
    "id": "exit-btc-55500",
    "coin": "BTC",
    "dir": "up",
@@ -202,12 +194,52 @@
    "plan": "If you sold any BTC higher: buy it back here in two halves ($45.5k and $44k)."
   },
   {
-   "id": "rebuy-eth-1440",
+   "id": "perp-btc-52000",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 52000,
+   "title": "PERP: BTC $52k cluster",
+   "plan": "Close HALF the 2x perp here (≈ −$20)."
+  },
+  {
+   "id": "perp-btc-53100",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 53100,
+   "title": "PERP: BTC $53.1k = your perp entry (breakeven), $53.2-53.5k cluster",
+   "plan": "Close the REST of the perp at breakeven."
+  },
+  {
+   "id": "perp-btc-47900",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 47900,
+   "title": "PERP SAFETY: BTC fell back into the old range",
+   "plan": "If a 4h candle CLOSES below $48k, close the perp (breakout failed)."
+  },
+  {
+   "id": "swap-eth-1545",
+   "coin": "ETH",
+   "dir": "up",
+   "price": 1545,
+   "title": "ETH SWAP: sell 1/3 at $1,545 (≈ breakeven, $1,522-1,548 clusters)",
+   "plan": "Sell 0.66 ETH. Rebuy in two halves at $1,420 and $1,335."
+  },
+  {
+   "id": "swap-eth-1420",
    "coin": "ETH",
    "dir": "down",
-   "price": 1440,
-   "title": "REBUY zone: ETH $1,420-1,450 (retest)",
-   "plan": "If you sold ETH higher: buy back half here, half at $1,300."
+   "price": 1420,
+   "title": "ETH SWAP REBUY #1: $1,420",
+   "plan": "If you sold 0.66 ETH at ~$1,545: buy back half the USDT here."
+  },
+  {
+   "id": "swap-eth-1335",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1335,
+   "title": "ETH SWAP REBUY #2: $1,335",
+   "plan": "Buy back the other half."
   }
  ]
 }
