@@ -138,20 +138,20 @@
    "plan": "A WEEKLY close above here = bull market back: stop selling, hold everything."
   },
   {
-   "id": "perp-btc-48800",
+   "id": "perp-btc-47900",
    "coin": "BTC",
    "dir": "up",
-   "price": 48800,
-   "title": "PERP EXIT: BTC $48.8k (1h liquidity)",
-   "plan": "Close the whole 2x perp here (≈ −$160) - leverage off before any deeper drop."
+   "price": 47900,
+   "title": "PERP EXIT: BTC $47.9k (15m/1h liquidity)",
+   "plan": "Close the whole 2x perp here (about -$193). Weekend bounce target."
   },
   {
-   "id": "perp-btc-45400",
+   "id": "perp-btc-44400",
    "coin": "BTC",
    "dir": "down",
-   "price": 45400,
-   "title": "PERP STOP: BTC below $45.4k",
-   "plan": "Close the 2x perp now if it's still open."
+   "price": 44400,
+   "title": "PERP STOP: BTC below $44.4k",
+   "plan": "Close the 2x perp now (about -$322). Stop sits under the $44.6-46.2k liquidity pool so a weekend wick does not take it."
   },
   {
    "id": "be-eth-1545",
