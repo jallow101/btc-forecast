@@ -106,30 +106,6 @@
    "plan": "If you sold any BTC higher: buy it back here in two halves ($45.5k and $44k)."
   },
   {
-   "id": "perp-btc-53100",
-   "coin": "BTC",
-   "dir": "up",
-   "price": 53100,
-   "title": "PERP: BTC $53.1k = your perp entry",
-   "plan": "Close HALF the perp (breakeven). Then set a stop on the other half at $50,500."
-  },
-  {
-   "id": "perp-btc-57800",
-   "coin": "BTC",
-   "dir": "up",
-   "price": 57800,
-   "title": "PERP: BTC $57.8k (daily MA25 + 4h cluster)",
-   "plan": "Close the rest of the perp (≈ +$87)."
-  },
-  {
-   "id": "perp-btc-47900",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 47900,
-   "title": "PERP SAFETY: BTC back below $48k",
-   "plan": "If a 4h candle CLOSES below $48k before $53.1k: close the perp."
-  },
-  {
    "id": "rally-btc-57800",
    "coin": "BTC",
    "dir": "up",
@@ -162,28 +138,44 @@
    "plan": "A WEEKLY close above here = bull market back: stop selling, hold everything."
   },
   {
-   "id": "rally-eth-1730",
-   "coin": "ETH",
+   "id": "perp-btc-48800",
+   "coin": "BTC",
    "dir": "up",
-   "price": 1730,
-   "title": "SELL 0.5 ETH: $1,727-1,764 (4h clusters)",
-   "plan": "Sell 0.5 ETH."
+   "price": 48800,
+   "title": "PERP EXIT: BTC $48.8k (1h liquidity)",
+   "plan": "Close the whole 2x perp here (≈ −$160) - leverage off before any deeper drop."
   },
   {
-   "id": "rally-eth-1830",
-   "coin": "ETH",
-   "dir": "up",
-   "price": 1830,
-   "title": "SELL 0.5 ETH: $1,830 (≈ BTC $60.5k)",
-   "plan": "Sell 0.5 ETH."
+   "id": "perp-btc-45400",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 45400,
+   "title": "PERP STOP: BTC below $45.4k",
+   "plan": "Close the 2x perp now if it's still open."
   },
   {
-   "id": "rally-eth-1950",
+   "id": "be-eth-1545",
    "coin": "ETH",
    "dir": "up",
-   "price": 1950,
-   "title": "SELL 0.5 ETH: $1,950 (≈ BTC $64-65k)",
-   "plan": "Sell 0.5 ETH. Keep ~0.47 ETH as core."
+   "price": 1545,
+   "title": "ETH BREAKEVEN EXIT: $1,540-1,548 (above your $1,524 avg + fees)",
+   "plan": "Sell 1.31 ETH (two-thirds). Keep 0.66 ETH as core. Rebuy alerts: $1,350 / $1,250 / $1,150."
+  },
+  {
+   "id": "be-btc-52400",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 52400,
+   "title": "BTC BREAKEVEN: $52.4k = your spot average + fees",
+   "plan": "Optional: sell half the BTC spot (0.028) here; keep the rest for the $57.8k+ plan."
+  },
+  {
+   "id": "cut-btc-41800",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 41800,
+   "title": "BTC broke the Dec 4 capitulation low ($41.8k)",
+   "plan": "Watch the WEEKLY close: below $41.8k = the market is heading for $36-38k. Then follow the long-term ladder, don't panic-sell spot."
   }
  ]
 }
