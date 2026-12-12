@@ -210,12 +210,12 @@
    "plan": "Range breaking down. Perp has no stop (liq ~$22k): do not move funds out of Bybit, it raises the liquidation price."
   },
   {
-   "id": "be-btc-52000",
+   "id": "bin-btc-53000",
    "coin": "BTC",
    "dir": "up",
-   "price": 52000,
-   "title": "BTC: Binance lot breakeven $52.0k",
-   "plan": "Optional: sell part of the Binance 0.0437 BTC (breakeven). Otherwise keep as core."
+   "price": 53000,
+   "title": "BTC $53k: Binance half exit",
+   "plan": "Sell 0.0218 of the Binance 0.0437 BTC (about +$22). Keep 0.0219 as core for $60-63k."
   }
  ]
 }
