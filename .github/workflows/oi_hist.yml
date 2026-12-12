@@ -12,9 +12,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m btcf.oi_hist
+      - run: python -m btcf.fng_hist
       - name: Publish to oi-data branch
         run: |
-          mkdir /tmp/pub && cp data/oi_4h_*.csv /tmp/pub/
+          mkdir /tmp/pub && cp data/oi_4h_*.csv data/fng.csv /tmp/pub/
           cd /tmp/pub && git init -q -b oi-data
           git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 add -A
           git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 commit -qm "OI history"
