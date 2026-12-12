@@ -138,12 +138,12 @@
    "plan": "A WEEKLY close above here = bull market back: stop selling, hold everything."
   },
   {
-   "id": "perp-btc-47900",
+   "id": "perp-btc-47850",
    "coin": "BTC",
    "dir": "up",
-   "price": 47900,
-   "title": "PERP EXIT: BTC $47.9k (15m/1h liquidity)",
-   "plan": "Close the whole 2x perp here (about -$193). Weekend bounce target."
+   "price": 47850,
+   "title": "PERP EXIT: BTC $47.85k (4h MA20 + liquidity)",
+   "plan": "Close the whole 2x perp here (about -$195)."
   },
   {
    "id": "perp-btc-44400",
@@ -176,6 +176,22 @@
    "price": 41800,
    "title": "BTC broke the Dec 4 capitulation low ($41.8k)",
    "plan": "Watch the WEEKLY close: below $41.8k = the market is heading for $36-38k. Then follow the long-term ladder, don't panic-sell spot."
+  },
+  {
+   "id": "brk-btc-48800",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 48800,
+   "title": "BREAKOUT: BTC above $48.8k",
+   "plan": "Thin volume above - fast move to $50.5-53k likely. Watch for a 4h close above 48.8k."
+  },
+  {
+   "id": "brk-btc-45000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 45000,
+   "title": "BREAKDOWN: BTC below $45k",
+   "plan": "Range lost - next shelf $43-44k, then thin to $41-42k. Perp stop at 44.4k."
   }
  ]
 }
