@@ -2,7 +2,7 @@ name: "OI history (4h, 40 days)"
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   oi:
     runs-on: ubuntu-latest
@@ -12,7 +12,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m btcf.oi_hist
-      - uses: actions/upload-artifact@v4
-        with:
-          name: oi
-          path: data/oi_4h_*.csv
+      - name: Publish to oi-data branch
+        run: |
+          mkdir /tmp/pub && cp data/oi_4h_*.csv /tmp/pub/
+          cd /tmp/pub && git init -q -b oi-data
+          git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 add -A
+          git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 commit -qm "OI history"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" oi-data
