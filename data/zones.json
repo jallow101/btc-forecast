@@ -183,7 +183,7 @@
    "dir": "up",
    "price": 51500,
    "title": "BTC SPOT EXIT: $51.5k (Bybit lot breakeven)",
-   "plan": "Sell the Bybit 0.0221 BTC. Keep the Binance 0.034 BTC as core."
+   "plan": "Sell the Bybit 0.0221 BTC. Keep the Binance 0.0437 BTC as core."
   },
   {
    "id": "perp-btc-51000",
@@ -208,6 +208,14 @@
    "price": 44400,
    "title": "WARNING: BTC below $44.4k",
    "plan": "Range breaking down. Perp has no stop (liq ~$22k): do not move funds out of Bybit, it raises the liquidation price."
+  },
+  {
+   "id": "be-btc-52000",
+   "coin": "BTC",
+   "dir": "up",
+   "price": 52000,
+   "title": "BTC: Binance lot breakeven $52.0k",
+   "plan": "Optional: sell part of the Binance 0.0437 BTC (breakeven). Otherwise keep as core."
   }
  ]
 }
