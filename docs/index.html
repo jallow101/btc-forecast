@@ -98,6 +98,13 @@ a.row-link { color: inherit; text-decoration: none; }
     <p class="muted" style="margin:6px 0 0"><a href="liquidity.html" style="color:inherit">Full heatmap →</a></p>
   </section>
 
+  <section class="panel" id="t-smart">
+    <h2>Smart money <span class="chip n" id="sm-chip">…</span></h2>
+    <p class="muted" style="margin:0 0 6px">What the most profitable traders and big players are doing. A filter for timing, not a signal on its own. Updated hourly.</p>
+    <div class="tw"><table><tbody id="sm-t"><tr><td class="muted">Loading…</td></tr></tbody></table></div>
+    <p class="muted" id="sm-note" style="margin:6px 0 0"></p>
+  </section>
+
   <section class="panel" id="t-week">
     <h2>This week</h2>
     <div class="two" id="tw-two"></div>
@@ -589,6 +596,43 @@ function renderWeek() {
   $('tw-odds-h').textContent = `Chance next week (to ${fd(pd(nx.week_ending)).slice(0, 6)}) closes above…`;
   $('tw-odds').innerHTML = lv.map((v) => { const p = 1 - cdf(nx.week_ending, v); return `<tr><td>${usd(v)}</td><td style="width:60%"><div style="height:10px;border-radius:3px;background:var(--accent);width:${Math.round(p * 100)}%"></div></td><td>${pctf(p)}</td></tr>`; }).join('');
 }
+async function renderSmart() {
+  let S;
+  try { S = await fetchJ(RAWB + 'trades-data/smart.json?v=' + Date.now()); } catch (e) { $('sm-t').innerHTML = '<tr><td class="muted">Appears after the next hourly scan.</td></tr>'; return; }
+  const C = COIN.toUpperCase(), rows = [], f1 = (v) => (v > 0 ? '+' : '') + v.toFixed(0) + '%';
+  let score = 0, n = 0;
+  const h = ((S.hyperliquid || {}).by_coin || {})[C];
+  if (h && h.long_usd + h.short_usd > 0) {
+    const side = h.net_long_pct > 10 ? '<b class="up">net long</b>' : h.net_long_pct < -10 ? '<b class="dn">net short</b>' : 'balanced';
+    const ent = h.net_long_pct >= 0 ? h.avg_long_entry : h.avg_short_entry;
+    rows.push(['Top 50 Hyperliquid traders (all positions)', `${side} ${f1(h.net_long_pct)} · ${h.n_long} long / ${h.n_short} short<br><span class="muted">avg entry ${usd(ent)}</span>`]);
+    if (h.fresh_net_pct != null) {
+      const fs = h.fresh_net_pct > 10 ? '<b class="up">buying</b>' : h.fresh_net_pct < -10 ? '<b class="dn">selling</b>' : 'mixed';
+      rows.push(['…opened near today\'s price', `${fs} ${f1(h.fresh_net_pct)} · ${h.fresh_n_long} long / ${h.fresh_n_short} short`]);
+      score += 2 * Math.sign(Math.round(h.fresh_net_pct / 10)); n += 2;
+    }
+  }
+  const t = (S.okx_top || {})[C];
+  if (t && t.top_pos_ratio) {
+    rows.push(['OKX biggest accounts vs everyone (long/short)', `top ${t.top_pos_ratio.toFixed(2)} vs all ${t.all_acct_ratio.toFixed(2)}` + (t.all_acct_ratio > 1.5 && t.top_pos_ratio < 1 ? ' <span class="muted">— crowd long, whales not</span>' : '')]);
+    score += t.top_pos_ratio > 1.1 ? 1 : t.top_pos_ratio < 0.9 ? -1 : 0; n += 1;
+  }
+  const cp = S.coinbase_premium;
+  if (cp && C === 'BTC' && cp.now_pct != null) {
+    rows.push(['Coinbase premium (US buyers)', `${cp.now_pct > 0 ? '<b class="up">' : '<b class="dn">'}${cp.now_pct.toFixed(3)}%</b> · 24h avg ${cp.avg24_pct.toFixed(3)}%`]);
+    score += cp.avg24_pct > 0.05 ? 1 : cp.avg24_pct < -0.05 ? -1 : 0; n += 1;
+  }
+  const tk = (S.taker || {})[C];
+  if (tk) {
+    rows.push(['Aggressive buying vs selling, 24h', `spot ${f1(tk.spot.net24h_pct)} · futures ${f1(tk.contracts.net24h_pct)}`]);
+    score += tk.spot.net24h_pct > 3 ? 1 : tk.spot.net24h_pct < -3 ? -1 : 0; n += 1;
+  }
+  $('sm-t').innerHTML = rows.map(([a, b]) => `<tr><td><div class="muted">${a}</div>${b}</td></tr>`).join('') || '<tr><td class="muted">No data for this coin yet.</td></tr>';
+  const r = n ? score / n : 0, chip = $('sm-chip');
+  chip.className = 'chip ' + (r > 0.25 ? 'g' : r < -0.25 ? 'y' : 'n');
+  chip.textContent = r > 0.25 ? 'leaning long' : r < -0.25 ? 'leaning short' : 'mixed';
+  $('sm-note').textContent = `Snapshot ${S.made.replace('T', ' ').slice(0, 16)} UTC. Being logged every hour; we'll only trust it once a backtest shows it helps.`;
+}
 async function renderUpcoming() {
   const out = [], now = Date.now();
   const nextRun = new Date(); nextRun.setUTCHours(0, 30, 0, 0); if (nextRun <= new Date()) nextRun.setUTCDate(nextRun.getUTCDate() + 1);
@@ -628,7 +672,7 @@ function today() {
   todayStarted = true;
   Promise.all(['1h', '4h'].map((tf) => fetchJ(RAWB + `liq-data/${COIN.toUpperCase()}_${tf}.json?v=` + Date.now()).catch(() => null)))
     .then((r) => { LIQ = r.filter(Boolean); renderLiq(); });
-  renderUpcoming();
+  renderUpcoming(); renderSmart();
   refreshLive(); liveTimer = setInterval(refreshLive, 30000);
 }
 
