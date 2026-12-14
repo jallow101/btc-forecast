@@ -57,7 +57,7 @@ jobs:
             python -m btcf.daytrade || true
             python -m btcf.rangetrade || true
             # smart money: once an hour (first pass after the hour)
-            if [ "10#$(date -u +%M)" -lt 15 ] || [ ! -f out/trades/smart.json ]; then python -m btcf.smart || true; fi
+            if [ $(( 10#$(date -u +%M) )) -lt 15 ] || [ ! -f out/trades/smart.json ]; then python -m btcf.smart || true; fi
             if [ -n "$(ls out/trades)" ]; then
               ( cd out/trades && rm -rf .git && git init -q -b trades-data \
                 && git config user.name "github-actions[bot]" \
