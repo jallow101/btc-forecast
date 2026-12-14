@@ -2,102 +2,6 @@
  "note": "Price alerts for the re-entry plan. dir=down fires when price trades at or below the level, dir=up at or above. Edit freely. Today's predicted-low alerts are added automatically each day from the daily model.",
  "zones": [
   {
-   "id": "lt-btc-48000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 48000,
-   "title": "LONG-TERM ladder #1: BTC $48k",
-   "plan": "Buy $1,000 BTC spot (tranche 1 of 5). No stop - long-term hold."
-  },
-  {
-   "id": "lt-btc-44000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 44000,
-   "title": "LONG-TERM ladder #2: BTC $44k",
-   "plan": "Buy $1,250 BTC spot (tranche 2 of 5)."
-  },
-  {
-   "id": "lt-btc-40000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 40000,
-   "title": "LONG-TERM ladder #3: BTC $40k",
-   "plan": "Buy $1,500 BTC spot (tranche 3 of 5)."
-  },
-  {
-   "id": "lt-btc-36000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 36000,
-   "title": "LONG-TERM ladder #4: BTC $36k",
-   "plan": "Buy $1,250 BTC spot (tranche 4 of 5). Reserve unlocked: up to $2k BTC perp long at 2x ISOLATED."
-  },
-  {
-   "id": "lt-btc-32000",
-   "coin": "BTC",
-   "dir": "down",
-   "price": 32000,
-   "title": "LONG-TERM ladder #5: BTC $32k",
-   "plan": "Buy $1,000 BTC spot (tranche 5 of 5). Reserve: rest of the $3-5k."
-  },
-  {
-   "id": "lt-eth-1350",
-   "coin": "ETH",
-   "dir": "down",
-   "price": 1350,
-   "title": "LONG-TERM ladder: ETH $1,350",
-   "plan": "Buy $500 ETH spot (1 of 4)."
-  },
-  {
-   "id": "lt-eth-1250",
-   "coin": "ETH",
-   "dir": "down",
-   "price": 1250,
-   "title": "LONG-TERM ladder: ETH $1,250",
-   "plan": "Buy $750 ETH spot (2 of 4)."
-  },
-  {
-   "id": "lt-eth-1150",
-   "coin": "ETH",
-   "dir": "down",
-   "price": 1150,
-   "title": "LONG-TERM ladder: ETH $1,150",
-   "plan": "Buy $750 ETH spot (3 of 4)."
-  },
-  {
-   "id": "lt-eth-1050",
-   "coin": "ETH",
-   "dir": "down",
-   "price": 1050,
-   "title": "LONG-TERM ladder: ETH $1,050",
-   "plan": "Buy $750 ETH spot (4 of 4)."
-  },
-  {
-   "id": "lt-sol-52",
-   "coin": "SOL",
-   "dir": "down",
-   "price": 52,
-   "title": "LONG-TERM ladder: SOL $52",
-   "plan": "Buy $400 SOL spot (1 of 3)."
-  },
-  {
-   "id": "lt-sol-45",
-   "coin": "SOL",
-   "dir": "down",
-   "price": 45,
-   "title": "LONG-TERM ladder: SOL $45",
-   "plan": "Buy $450 SOL spot (2 of 3)."
-  },
-  {
-   "id": "lt-sol-38",
-   "coin": "SOL",
-   "dir": "down",
-   "price": 38,
-   "title": "LONG-TERM ladder: SOL $38",
-   "plan": "Buy $450 SOL spot (3 of 3)."
-  },
-  {
    "id": "rebuy-btc-45500",
    "coin": "BTC",
    "dir": "down",
@@ -216,6 +120,102 @@
    "price": 53000,
    "title": "BTC $53k: Binance half exit",
    "plan": "Sell 0.0218 of the Binance 0.0437 BTC (about +$22). Keep 0.0219 as core for $60-63k."
+  },
+  {
+   "id": "lt-btc-42000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 42000,
+   "title": "LONG-TERM BUY: BTC $42,000",
+   "plan": "T1 -67% ATH: buy ~$975"
+  },
+  {
+   "id": "lt-btc-38000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 38000,
+   "title": "LONG-TERM BUY: BTC $38,000",
+   "plan": "T2 -70% ATH: buy ~$1,365"
+  },
+  {
+   "id": "lt-btc-34000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 34000,
+   "title": "LONG-TERM BUY: BTC $34,000",
+   "plan": "T3 -73% ATH: buy ~$1,560"
+  },
+  {
+   "id": "lt-btc-31000",
+   "coin": "BTC",
+   "dir": "down",
+   "price": 31000,
+   "title": "LONG-TERM BUY: BTC $31,000",
+   "plan": "DEEP -75% ATH: extra funds (~60%)"
+  },
+  {
+   "id": "lt-eth-1350",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1350,
+   "title": "LONG-TERM BUY: ETH $1,350",
+   "plan": "T1 -73% ATH: buy ~$575"
+  },
+  {
+   "id": "lt-eth-1150",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 1150,
+   "title": "LONG-TERM BUY: ETH $1,150",
+   "plan": "T2 -77% ATH: buy ~$805"
+  },
+  {
+   "id": "lt-eth-990",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 990,
+   "title": "LONG-TERM BUY: ETH $990",
+   "plan": "T3 -80% ATH: buy ~$920"
+  },
+  {
+   "id": "lt-eth-850",
+   "coin": "ETH",
+   "dir": "down",
+   "price": 850,
+   "title": "LONG-TERM BUY: ETH $850",
+   "plan": "DEEP -83% ATH: extra funds (~25%)"
+  },
+  {
+   "id": "lt-sol-44",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 44,
+   "title": "LONG-TERM BUY: SOL $44",
+   "plan": "T1 -85% ATH: buy ~$400"
+  },
+  {
+   "id": "lt-sol-35",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 35,
+   "title": "LONG-TERM BUY: SOL $35",
+   "plan": "T2 -88% ATH: buy ~$560"
+  },
+  {
+   "id": "lt-sol-28",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 28,
+   "title": "LONG-TERM BUY: SOL $28",
+   "plan": "T3 -90% ATH: buy ~$640"
+  },
+  {
+   "id": "lt-sol-21",
+   "coin": "SOL",
+   "dir": "down",
+   "price": 21,
+   "title": "LONG-TERM BUY: SOL $21",
+   "plan": "DEEP -93% ATH: extra funds (~15%)"
   }
  ]
 }
