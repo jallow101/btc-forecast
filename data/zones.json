@@ -127,7 +127,7 @@
    "dir": "down",
    "price": 42000,
    "title": "LONG-TERM BUY: BTC $42,000",
-   "plan": "T1: buy $1,000"
+   "plan": "T1 -67% ATH: buy ~$600"
   },
   {
    "id": "lt-btc-38000",
@@ -135,7 +135,7 @@
    "dir": "down",
    "price": 38000,
    "title": "LONG-TERM BUY: BTC $38,000",
-   "plan": "T2: buy $1,250"
+   "plan": "T2 -70% ATH: buy ~$840"
   },
   {
    "id": "lt-btc-34000",
@@ -143,7 +143,7 @@
    "dir": "down",
    "price": 34000,
    "title": "LONG-TERM BUY: BTC $34,000",
-   "plan": "T3: buy $1,500"
+   "plan": "T3 -73% ATH: buy ~$960"
   },
   {
    "id": "lt-btc-31000",
@@ -151,7 +151,7 @@
    "dir": "down",
    "price": 31000,
    "title": "LONG-TERM BUY: BTC $31,000",
-   "plan": "T4 deep: buy $1,250 (after weekly close <34k)"
+   "plan": "DEEP -75% ATH: extra earnings only"
   },
   {
    "id": "lt-eth-1350",
@@ -159,7 +159,7 @@
    "dir": "down",
    "price": 1350,
    "title": "LONG-TERM BUY: ETH $1,350",
-   "plan": "T1: buy $600"
+   "plan": "T1 -73% ATH: buy ~$550"
   },
   {
    "id": "lt-eth-1150",
@@ -167,7 +167,7 @@
    "dir": "down",
    "price": 1150,
    "title": "LONG-TERM BUY: ETH $1,150",
-   "plan": "T2: buy $750"
+   "plan": "T2 -77% ATH: buy ~$770"
   },
   {
    "id": "lt-eth-990",
@@ -175,7 +175,7 @@
    "dir": "down",
    "price": 990,
    "title": "LONG-TERM BUY: ETH $990",
-   "plan": "T3: buy $900"
+   "plan": "T3 -80% ATH: buy ~$880"
   },
   {
    "id": "lt-eth-850",
@@ -183,7 +183,7 @@
    "dir": "down",
    "price": 850,
    "title": "LONG-TERM BUY: ETH $850",
-   "plan": "T4 deep: buy $750"
+   "plan": "DEEP -83% ATH: extra earnings only"
   },
   {
    "id": "lt-sol-44",
@@ -191,7 +191,7 @@
    "dir": "down",
    "price": 44,
    "title": "LONG-TERM BUY: SOL $44",
-   "plan": "T1: buy $400"
+   "plan": "T1 -85% ATH: buy ~$325"
   },
   {
    "id": "lt-sol-35",
@@ -199,7 +199,7 @@
    "dir": "down",
    "price": 35,
    "title": "LONG-TERM BUY: SOL $35",
-   "plan": "T2: buy $500"
+   "plan": "T2 -88% ATH: buy ~$455"
   },
   {
    "id": "lt-sol-28",
@@ -207,7 +207,7 @@
    "dir": "down",
    "price": 28,
    "title": "LONG-TERM BUY: SOL $28",
-   "plan": "T3: buy $600"
+   "plan": "T3 -90% ATH: buy ~$520"
   },
   {
    "id": "lt-sol-21",
@@ -215,7 +215,31 @@
    "dir": "down",
    "price": 21,
    "title": "LONG-TERM BUY: SOL $21",
-   "plan": "T4 deep: buy $500"
+   "plan": "DEEP -93% ATH: extra earnings only"
+  },
+  {
+   "id": "lt-wld-0.18",
+   "coin": "WLD",
+   "dir": "down",
+   "price": 0.18,
+   "title": "LONG-TERM BUY: WLD $0.18",
+   "plan": "T1: buy ~$125 (only if BTC <= $42k)"
+  },
+  {
+   "id": "lt-wld-0.14",
+   "coin": "WLD",
+   "dir": "down",
+   "price": 0.14,
+   "title": "LONG-TERM BUY: WLD $0.14",
+   "plan": "T2: buy ~$175"
+  },
+  {
+   "id": "lt-wld-0.1",
+   "coin": "WLD",
+   "dir": "down",
+   "price": 0.1,
+   "title": "LONG-TERM BUY: WLD $0.1",
+   "plan": "T3: buy ~$200"
   }
  ]
 }
