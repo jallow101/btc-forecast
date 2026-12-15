@@ -1,114 +1,94 @@
 {
- "made": "2026-12-14T19:50+00:00",
+ "made": "2026-12-15T00:33+00:00",
  "period": {
   "BTC": [
-   "2025-11-09",
-   "2026-12-14"
+   "2025-11-10",
+   "2026-12-15"
   ],
   "ETH": [
-   "2025-11-09",
-   "2026-12-14"
+   "2025-11-10",
+   "2026-12-15"
   ],
   "SOL": [
-   "2025-11-09",
-   "2026-12-14"
+   "2025-11-10",
+   "2026-12-15"
   ]
  },
  "every_fill": {
-  "n": 598,
-  "avg_pct": -0.33,
+  "n": 595,
+  "avg_pct": -0.32,
   "win_pct": 44,
-  "tp_pct": 41,
-  "usd_total_2500": -4884,
+  "tp_pct": 42,
+  "usd_total_2500": -4773,
   "by_exit": {
-   "not moving": 276,
-   "TP": 248,
-   "stop": 67,
+   "not moving": 275,
+   "TP": 247,
+   "stop": 66,
    "3 days": 7
   },
   "by_coin": {
-   "BTC": -0.3,
-   "ETH": -0.43,
-   "SOL": -0.25
+   "BTC": -0.28,
+   "ETH": -0.46,
+   "SOL": -0.23
   }
  },
  "setup_only": {
-  "n": 21,
-  "avg_pct": -0.06,
-  "win_pct": 48,
-  "tp_pct": 48,
-  "usd_total_2500": -33,
+  "n": 40,
+  "avg_pct": -0.34,
+  "win_pct": 42,
+  "tp_pct": 40,
+  "usd_total_2500": -339,
   "by_exit": {
-   "not moving": 10,
-   "TP": 10,
-   "stop": 1
+   "not moving": 21,
+   "TP": 16,
+   "stop": 3
   },
   "by_coin": {
-   "BTC": 0.26,
-   "ETH": -0.51,
-   "SOL": 0.49
+   "BTC": 0.17,
+   "ETH": -0.8,
+   "SOL": -0.5
   },
   "ci90_avg_pct": [
-   -1.18,
-   0.97
+   -1.05,
+   0.35
   ]
  },
  "oversold_only": {
-  "n": 150,
-  "avg_pct": -0.36,
-  "win_pct": 44,
+  "n": 191,
+  "avg_pct": -0.35,
+  "win_pct": 45,
   "tp_pct": 43,
-  "usd_total_2500": -1360,
+  "usd_total_2500": -1657,
   "by_exit": {
-   "TP": 64,
-   "not moving": 59,
-   "stop": 25,
+   "TP": 82,
+   "not moving": 80,
+   "stop": 27,
    "3 days": 2
   },
   "by_coin": {
-   "BTC": -0.28,
-   "ETH": -0.68,
-   "SOL": 0.03
+   "BTC": -0.29,
+   "ETH": -0.73,
+   "SOL": -0.03
   }
  },
  "magnet_only": {
   "n": 154,
-  "avg_pct": -0.33,
+  "avg_pct": -0.34,
   "win_pct": 40,
   "tp_pct": 38,
-  "usd_total_2500": -1277,
+  "usd_total_2500": -1314,
   "by_exit": {
    "not moving": 83,
    "TP": 59,
    "stop": 12
   },
   "by_coin": {
-   "BTC": -0.37,
-   "ETH": -0.3,
+   "BTC": -0.31,
+   "ETH": -0.39,
    "SOL": -0.32
   }
  },
  "setup_trades": [
-  {
-   "coin": "BTC",
-   "d": "2026-02-03",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "not moving",
-   "ret": -0.57,
-   "exit_d": "2026-02-04"
-  },
-  {
-   "coin": "BTC",
-   "d": "2026-02-07",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "TP",
-   "ret": 2.61,
-   "exit_d": "2026-02-08"
-  },
   {
    "coin": "BTC",
    "d": "2026-02-09",
@@ -168,6 +148,26 @@
    "why": "not moving",
    "ret": -1.96,
    "exit_d": "2025-11-12"
+  },
+  {
+   "coin": "ETH",
+   "d": "2025-11-29",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -0.21,
+   "exit_d": "2025-11-29"
+  },
+  {
+   "coin": "ETH",
+   "d": "2025-12-01",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -4.34,
+   "exit_d": "2025-12-01"
   },
   {
    "coin": "ETH",
@@ -258,6 +258,96 @@
    "why": "stop",
    "ret": -7.87,
    "exit_d": "2026-12-05"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-11-11",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -4.08,
+   "exit_d": "2025-11-11"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-11-19",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "stop",
+   "ret": -4.27,
+   "exit_d": "2025-11-19"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-11-20",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -1.09,
+   "exit_d": "2025-11-21"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-11-26",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "TP",
+   "ret": 2.86,
+   "exit_d": "2025-11-26"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-11-28",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -0.1,
+   "exit_d": "2025-11-29"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-12-04",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -2.55,
+   "exit_d": "2025-12-05"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-12-12",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -1.14,
+   "exit_d": "2025-12-13"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-12-21",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "TP",
+   "ret": 1.98,
+   "exit_d": "2025-12-21"
+  },
+  {
+   "coin": "SOL",
+   "d": "2025-12-23",
+   "setup": true,
+   "oversold": true,
+   "magnet_up": true,
+   "why": "not moving",
+   "ret": -0.06,
+   "exit_d": "2025-12-24"
   },
   {
    "coin": "SOL",
