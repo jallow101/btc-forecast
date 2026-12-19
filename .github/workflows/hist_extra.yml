@@ -1,0 +1,28 @@
+name: "Extra coin history (one-off)"
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          mkdir -p data/hist
+          python - <<'P'
+          from btcf import hist_fetch as h
+          for c, i in {"WLD": "WLD-USDT", "BNB": "BNB-USDT", "ASTER": "ASTER-USDT"}.items():
+              try: h.fetch(c, i)
+              except Exception as e: print(c, "failed", e)
+          P
+      - name: Publish
+        run: |
+          mkdir /tmp/pub && cp data/hist/WLD_15m.csv data/hist/BNB_15m.csv data/hist/ASTER_15m.csv /tmp/pub/ 2>/dev/null || true
+          cd /tmp/pub && ls && git init -q -b hist-extra
+          git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 add -A
+          git -c user.email=jallow101@users.noreply.github.com -c user.name=jallow101 commit -qm hist
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" hist-extra
