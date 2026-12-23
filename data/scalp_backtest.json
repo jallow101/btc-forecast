@@ -1,29 +1,29 @@
 {
- "made": "2026-12-23T00:33:37.820552+00:00",
+ "made": "2026-12-23T07:50:53.105334+00:00",
  "15m": {
   "BTC": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-23 00:30"
+    "2026-12-23 07:45"
    ],
    "days": 83,
    "1_rsi_hook": {
-    "n": 75,
-    "per_day": 0.9,
-    "win": 42.7,
-    "avg_net_pct": -0.349,
-    "total_net_pct": -26.16,
+    "n": 76,
+    "per_day": 0.92,
+    "win": 43.4,
+    "avg_net_pct": -0.334,
+    "total_net_pct": -25.36,
     "max_dd_pct": 31.17,
-    "avg_hold_bars": 23.0
+    "avg_hold_bars": 22.7
    },
    "2_hook+room": {
-    "n": 58,
-    "per_day": 0.7,
-    "win": 41.4,
-    "avg_net_pct": -0.364,
-    "total_net_pct": -21.09,
+    "n": 59,
+    "per_day": 0.71,
+    "win": 42.4,
+    "avg_net_pct": -0.344,
+    "total_net_pct": -20.29,
     "max_dd_pct": 27.29,
-    "avg_hold_bars": 21.2
+    "avg_hold_bars": 20.8
    },
    "3_hook+room+support": {
     "n": 24,
@@ -38,33 +38,33 @@
     "n": 0
    },
    "random": {
-    "win": 40.7,
-    "avg_net_pct": -0.364
+    "win": 40.1,
+    "avg_net_pct": -0.379
    }
   },
   "ETH": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-23 00:30"
+    "2026-12-23 07:45"
    ],
    "days": 83,
    "1_rsi_hook": {
-    "n": 96,
-    "per_day": 1.16,
-    "win": 44.8,
-    "avg_net_pct": -0.295,
-    "total_net_pct": -28.32,
+    "n": 97,
+    "per_day": 1.17,
+    "win": 45.4,
+    "avg_net_pct": -0.284,
+    "total_net_pct": -27.52,
     "max_dd_pct": 31.65,
-    "avg_hold_bars": 13.5
+    "avg_hold_bars": 13.4
    },
    "2_hook+room": {
-    "n": 76,
-    "per_day": 0.92,
-    "win": 42.1,
-    "avg_net_pct": -0.346,
-    "total_net_pct": -26.32,
+    "n": 77,
+    "per_day": 0.93,
+    "win": 42.9,
+    "avg_net_pct": -0.331,
+    "total_net_pct": -25.52,
     "max_dd_pct": 28.85,
-    "avg_hold_bars": 14.2
+    "avg_hold_bars": 14.1
    },
    "3_hook+room+support": {
     "n": 32,
@@ -80,32 +80,32 @@
    },
    "random": {
     "win": 43.3,
-    "avg_net_pct": -0.328
+    "avg_net_pct": -0.33
    }
   },
   "SOL": {
    "period": [
     "2026-09-30 11:00",
-    "2026-12-23 00:30"
+    "2026-12-23 07:45"
    ],
    "days": 83,
    "1_rsi_hook": {
-    "n": 102,
-    "per_day": 1.23,
-    "win": 41.2,
-    "avg_net_pct": -0.376,
-    "total_net_pct": -38.4,
+    "n": 104,
+    "per_day": 1.25,
+    "win": 41.3,
+    "avg_net_pct": -0.373,
+    "total_net_pct": -38.8,
     "max_dd_pct": 45.2,
-    "avg_hold_bars": 13.0
+    "avg_hold_bars": 12.8
    },
    "2_hook+room": {
-    "n": 89,
-    "per_day": 1.07,
-    "win": 41.6,
-    "avg_net_pct": -0.369,
-    "total_net_pct": -32.8,
+    "n": 91,
+    "per_day": 1.1,
+    "win": 41.8,
+    "avg_net_pct": -0.365,
+    "total_net_pct": -33.2,
     "max_dd_pct": 39.2,
-    "avg_hold_bars": 13.6
+    "avg_hold_bars": 13.4
    },
    "3_hook+room+support": {
     "n": 31,
@@ -126,20 +126,20 @@
     "avg_hold_bars": 9.0
    },
    "random": {
-    "win": 42.2,
-    "avg_net_pct": -0.347
+    "win": 43.0,
+    "avg_net_pct": -0.332
    }
   },
   "pooled": {
    "1_rsi_hook": {
-    "n": 273,
-    "win": 42.9,
-    "avg_net_pct": -0.34
+    "n": 277,
+    "win": 43.3,
+    "avg_net_pct": -0.331
    },
    "2_hook+room": {
-    "n": 223,
-    "win": 41.7,
-    "avg_net_pct": -0.36
+    "n": 227,
+    "win": 42.3,
+    "avg_net_pct": -0.348
    },
    "3_hook+room+support": {
     "n": 87,
@@ -152,9 +152,9 @@
     "avg_net_pct": -1.2
    },
    "random": {
-    "n": 36419,
-    "win": 42.2,
-    "avg_net_pct": -0.345
+    "n": 36522,
+    "win": 42.3,
+    "avg_net_pct": -0.343
    }
   }
  },
@@ -162,9 +162,9 @@
   "BTC": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-23 00:00"
+    "2026-12-23 07:00"
    ],
-   "days": 239,
+   "days": 240,
    "1_rsi_hook": {
     "n": 92,
     "per_day": 0.38,
@@ -209,9 +209,9 @@
   "ETH": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-23 00:00"
+    "2026-12-23 07:00"
    ],
-   "days": 239,
+   "days": 240,
    "1_rsi_hook": {
     "n": 106,
     "per_day": 0.44,
@@ -250,18 +250,18 @@
    },
    "random": {
     "win": 49.3,
-    "avg_net_pct": -0.208
+    "avg_net_pct": -0.212
    }
   },
   "SOL": {
    "period": [
     "2026-04-27 05:00",
-    "2026-12-23 00:00"
+    "2026-12-23 07:00"
    ],
-   "days": 239,
+   "days": 240,
    "1_rsi_hook": {
     "n": 104,
-    "per_day": 0.44,
+    "per_day": 0.43,
     "win": 41.3,
     "avg_net_pct": -0.372,
     "total_net_pct": -38.66,
@@ -296,8 +296,8 @@
     "avg_hold_bars": 2.0
    },
    "random": {
-    "win": 46.7,
-    "avg_net_pct": -0.258
+    "win": 46.9,
+    "avg_net_pct": -0.252
    }
   },
   "pooled": {
@@ -322,8 +322,8 @@
     "avg_net_pct": -0.397
    },
    "random": {
-    "n": 45286,
-    "win": 47.6,
+    "n": 45303,
+    "win": 47.7,
     "avg_net_pct": -0.235
    }
   }
