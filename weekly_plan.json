@@ -1,0 +1,51 @@
+{
+ "made": "2026-12-26T09:03:08.839780+00:00",
+ "revised": true,
+ "plans": {
+  "BTC": {
+   "price": 49122.0,
+   "trend": "up",
+   "heavy": "below",
+   "case": "against",
+   "inval": 47817.28571428572,
+   "mtf_up": 50808.91080530243,
+   "mtf_dn": 41509.73916042853,
+   "mtf_up_w": 2.585118398940196,
+   "mtf_dn_w": 8.593159370078475
+  },
+  "ETH": {
+   "price": 1567.4,
+   "trend": "up",
+   "heavy": "above",
+   "case": "with",
+   "inval": 1393.7220948054996,
+   "mtf_up": 1842.1032047951835,
+   "mtf_dn": 1393.7220948054996,
+   "mtf_up_w": 4.282892552497047,
+   "mtf_dn_w": 3.9274180645730246
+  },
+  "SOL": {
+   "price": 60.034,
+   "trend": "up",
+   "heavy": "below",
+   "case": "against",
+   "inval": 59.95114285714286,
+   "mtf_up": 63.35262733325545,
+   "mtf_dn": 52.215474029065454,
+   "mtf_up_w": 3.169183382824264,
+   "mtf_dn_w": 16.36472257079047
+  },
+  "WLD": {
+   "price": 0.2595,
+   "trend": "up",
+   "heavy": "above",
+   "case": "with",
+   "inval": 0.21655927725780796,
+   "mtf_up": 0.2730953926624501,
+   "mtf_dn": 0.21655927725780796,
+   "mtf_up_w": 6.404337039778913,
+   "mtf_dn_w": 5.8463984761199095
+  }
+ },
+ "text": "\ud83d\udce3 Mid-week update \u2014 week of 26 Dec 2026\nWhat changed: ETH new big cluster below at $1,394\n\nBTC $49,122 (-2.4% 24h) \u00b7 4h uptrend \u00b7 daily RSI6 60\nDaily MA7 $47,817 \u00b7 MA25 $47,490\n7-day map: above $51,487 (+4.8%, 22.0) | below $48,114 (-2.1%, 4.6)\n1-month map: above $50,809 (+3.4%, 2.6) | below $41,510 (-15.5%, 8.6)\n\u2192 Liquidity heavier below; it is against the trend (weak edge)\n\u2022 A (trend): uptrend continues toward $51,487\n\u2022 B (magnet, weaker): liquidity is heavier below \u2192 squeeze toward $41,510 if price loses the daily MA7 $47,817\n\u2022 Invalidation: Daily close below $47,817 switches to plan B. Trend and liquidity disagree: smaller size\n\u2022 Buy-the-dip zones (liquidity below): $48,114, $41,510\n\u2022 Model, week to 2027-01-03: $44,812\u2013$54,522 (median $49,500)\n\nETH $1,567 (-2.6% 24h) \u00b7 4h uptrend \u00b7 daily RSI6 60\nDaily MA7 $1,545 \u00b7 MA25 $1,484\n7-day map: above $1,633 (+4.2%, 9.4) | below $1,472 (-6.1%, 3.1)\n1-month map: above $1,842 (+17.5%, 4.3) | below $1,394 (-11.1%, 3.9)\n\u2192 Liquidity heavier above; it agrees with the trend (the case with a backtest edge)\n\u2022 A (main, backtest edge): trend and liquidity both point up \u2192 run toward $1,633, then $1,842\n\u2022 B: dip into $1,472 first to clear longs, then higher\n\u2022 Invalidation: 4h close below $1,394 cancels the bullish plan\n\u2022 Buy-the-dip zones (liquidity below): $1,472, $1,394\n\u2022 Model, week to 2027-01-03: $1,471\u2013$1,736 (median $1,600)\n\nSOL $60.03 (-3.7% 24h) \u00b7 4h uptrend \u00b7 daily RSI6 53\nDaily MA7 $59.95 \u00b7 MA25 $59.37\n7-day map: above $63.34 (+5.5%, 17.3) | below $55.61 (-7.4%, 7.9)\n1-month map: above $63.35 (+5.5%, 3.2) | below $52.22 (-13.0%, 16.4)\n\u2192 Liquidity heavier below; it is against the trend (weak edge)\n\u2022 A (trend): uptrend continues toward $63.34\n\u2022 B (magnet, weaker): liquidity is heavier below \u2192 squeeze toward $52.22 if price loses the daily MA7 $59.95\n\u2022 Invalidation: Daily close below $59.95 switches to plan B. Trend and liquidity disagree: smaller size\n\u2022 Buy-the-dip zones (liquidity below): $55.61, $52.22\n\u2022 Model, week to 2027-01-03: $57.00\u2013$69.00 (median $61.00)\n\nWLD $0.2595 (-1.5% 24h) \u00b7 4h uptrend \u00b7 daily RSI6 69\nDaily MA7 $0.2530 \u00b7 MA25 $0.2221\n7-day map: above $0.2737 (+5.5%, 8.1) | below $0.2525 (-2.7%, 1.5)\n1-month map: above $0.2731 (+5.2%, 6.4) | below $0.2166 (-16.5%, 5.8)\n\u2192 Liquidity heavier above; it agrees with the trend (the case with a backtest edge)\n\u2022 A (main, backtest edge): trend and liquidity both point up \u2192 run toward $0.2737\n\u2022 B: dip into $0.2525 first to clear longs, then higher\n\u2022 Invalidation: 4h close below $0.2166 cancels the bullish plan\n\u2022 Buy-the-dip zones (liquidity below): $0.2525, $0.2166\n\nExpected daily ranges (model, UTC days; 80% range in brackets):\n\u2022 BTC Sat: low $49,282 ($47,784\u2013$49,634) \u00b7 high $50,555 ($50,037\u2013$51,692)\n\u2022 BTC Sun: low $49,244 ($46,633\u2013$50,408) \u00b7 high $50,708 ($49,056\u2013$52,713)\n\u2022 ETH Sat: low $1,569 ($1,518\u2013$1,587) \u00b7 high $1,625 ($1,593\u2013$1,718)\n\u2022 ETH Sun: low $1,569 ($1,487\u2013$1,682) \u00b7 high $1,637 ($1,549\u2013$1,774)\n\u2022 SOL Sat: low $60.18 ($57.93\u2013$61.27) \u00b7 high $62.12 ($61.67\u2013$64.80)\n\u2022 SOL Sun: low $59.74 ($56.97\u2013$63.04) \u00b7 high $62.27 ($59.46\u2013$66.22)\n\nReal leverage (OKX perps):\n\u2022 BTC: Funding normal (-0.002%/8h): no side is badly crowded. Open interest +0.4% in 24h: leverage steady. Long/short accounts 1.57: fairly balanced. Last 24h on OKX: $8.9M longs and $9.7M shorts liquidated \u2014 mostly shorts got wiped.\n\u2022 ETH: Funding normal (-0.002%/8h): no side is badly crowded. Open interest +0.2% in 24h: leverage steady. Long/short accounts 2.24: most traders are long \u2014 the crowd is often wrong at extremes (leans bearish). Last 24h on OKX: $7.9M longs and $7.5M shorts liquidated \u2014 mostly longs got wiped.\n\n1% long setup: paper only, alerts off. 91 trades, 38.5% wins, -0.42% per trade after fees (random entries -0.35%)\n\nCalendar: no high-impact US data in this window\n\nHeadlines that could move it:\n\u2022 \u26a0\ufe0f Coinbase confirms exploit on Christmas, says user funds safe (Cointelegraph)\n\u2022 Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (Cointelegraph)\n\u2022 Bitcoin trades near $47K as US inflation fuels rate hike expectations (Cointelegraph)\n\u2022 Lido operator Launchnodes to exit Ethereum validators following security breach (Cointelegraph)\n\u2022 Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (Cointelegraph)\n\u2022 Over 70% of surveyed Korean banks, brokers eye stablecoin deals (Cointelegraph)\n\nLiquidity = estimates from candles (backtest: useful as targets when they agree with the trend; buying a sweep alone did not work). Not financial advice.\nhttps://jallow101.github.io/btc-forecast/liquidity.html"
+}
