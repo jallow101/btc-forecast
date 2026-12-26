@@ -1,5 +1,5 @@
 {
- "made": "2026-12-26T00:34+00:00",
+ "made": "2026-12-26T07:50+00:00",
  "period": {
   "BTC": [
    "2025-11-21",
@@ -15,60 +15,60 @@
   ]
  },
  "every_fill": {
-  "n": 591,
+  "n": 588,
   "avg_pct": -0.29,
   "win_pct": 45,
   "tp_pct": 42,
-  "usd_total_2500": -4250,
+  "usd_total_2500": -4203,
   "by_exit": {
-   "not moving": 272,
-   "TP": 246,
-   "stop": 66,
+   "not moving": 271,
+   "TP": 245,
+   "stop": 65,
    "3 days": 7
   },
   "by_coin": {
    "BTC": -0.26,
-   "ETH": -0.41,
-   "SOL": -0.2
+   "ETH": -0.43,
+   "SOL": -0.18
   }
  },
  "setup_only": {
-  "n": 21,
-  "avg_pct": 0.15,
-  "win_pct": 52,
-  "tp_pct": 52,
-  "usd_total_2500": 77,
+  "n": 20,
+  "avg_pct": 0.03,
+  "win_pct": 50,
+  "tp_pct": 50,
+  "usd_total_2500": 16,
   "by_exit": {
-   "TP": 11,
+   "TP": 10,
    "not moving": 9,
    "stop": 1
   },
   "by_coin": {
    "BTC": 0.26,
    "ETH": -0.35,
-   "SOL": 0.88
+   "SOL": 0.49
   },
   "ci90_avg_pct": [
-   -0.96,
-   1.2
+   -1.11,
+   1.07
   ]
  },
  "oversold_only": {
-  "n": 149,
-  "avg_pct": -0.37,
-  "win_pct": 44,
-  "tp_pct": 42,
-  "usd_total_2500": -1379,
+  "n": 147,
+  "avg_pct": -0.4,
+  "win_pct": 43,
+  "tp_pct": 41,
+  "usd_total_2500": -1486,
   "by_exit": {
-   "TP": 63,
+   "TP": 61,
    "not moving": 59,
    "stop": 25,
    "3 days": 2
   },
   "by_coin": {
-   "BTC": -0.34,
+   "BTC": -0.38,
    "ETH": -0.77,
-   "SOL": 0.09
+   "SOL": 0.03
   }
  },
  "magnet_only": {
@@ -248,16 +248,6 @@
    "why": "stop",
    "ret": -7.87,
    "exit_d": "2026-12-05"
-  },
-  {
-   "coin": "SOL",
-   "d": "2025-11-22",
-   "setup": true,
-   "oversold": true,
-   "magnet_up": true,
-   "why": "TP",
-   "ret": 2.43,
-   "exit_d": "2025-11-22"
   },
   {
    "coin": "SOL",
