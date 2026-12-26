@@ -1,0 +1,688 @@
+{
+ "made": "2026-12-26T20:02+00:00",
+ "hyperliquid": {
+  "traders_checked": 50,
+  "by_coin": {
+   "BTC": {
+    "long_usd": 125405496,
+    "short_usd": 249727190,
+    "n_long": 3,
+    "n_short": 9,
+    "net_long_pct": -33.1,
+    "avg_long_entry": 45623.4,
+    "avg_short_entry": 56372.5,
+    "avg_lev": 25.4,
+    "fresh_long_usd": 52260249,
+    "fresh_short_usd": 20971728,
+    "fresh_n_long": 2,
+    "fresh_n_short": 1,
+    "fresh_net_pct": 42.7
+   },
+   "ETH": {
+    "long_usd": 3132898,
+    "short_usd": 117525944,
+    "n_long": 1,
+    "n_short": 8,
+    "net_long_pct": -94.8,
+    "avg_long_entry": 1569.09,
+    "avg_short_entry": 1819.53,
+    "avg_lev": 23.2,
+    "fresh_long_usd": 3132898,
+    "fresh_short_usd": 35006005,
+    "fresh_n_long": 1,
+    "fresh_n_short": 3,
+    "fresh_net_pct": -83.6
+   },
+   "SOL": {
+    "long_usd": 49874,
+    "short_usd": 38729548,
+    "n_long": 1,
+    "n_short": 5,
+    "net_long_pct": -99.7,
+    "avg_long_entry": 80.94,
+    "avg_short_entry": 59.97,
+    "avg_lev": 20.0,
+    "fresh_long_usd": 0,
+    "fresh_short_usd": 27019726,
+    "fresh_n_long": 0,
+    "fresh_n_short": 2,
+    "fresh_net_pct": -100.0
+   }
+  },
+  "traders": [
+   {
+    "addr": "0x393d\u20262109",
+    "account": 582581440,
+    "pnl_30d": 71768570,
+    "roi_30d": 12.9,
+    "positions": []
+   },
+   {
+    "addr": "0x488d\u2026fe08",
+    "account": 215564201,
+    "pnl_30d": 25505807,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0x87f9\u2026e2cf",
+    "account": 99062307,
+    "pnl_30d": 22296368,
+    "roi_30d": 13.9,
+    "positions": []
+   },
+   {
+    "addr": "0x4eb8\u20267819",
+    "account": 172044891,
+    "pnl_30d": 20958565,
+    "roi_30d": 13.9,
+    "positions": []
+   },
+   {
+    "addr": "0x05ca\u2026c655",
+    "account": 166674760,
+    "pnl_30d": 20296213,
+    "roi_30d": 13.9,
+    "positions": []
+   },
+   {
+    "addr": "0x7fda\u202617d1",
+    "account": 44098798,
+    "pnl_30d": 20277568,
+    "roi_30d": 52.6,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 79652249,
+      "entry": 46448.2,
+      "lev": 30.0,
+      "liq": 60112.1066450729
+     },
+     {
+      "coin": "ETH",
+      "side": "long",
+      "usd": 3132898,
+      "entry": 1569.09,
+      "lev": 25.0,
+      "liq": null
+     },
+     {
+      "coin": "SOL",
+      "side": "short",
+      "usd": 12955389,
+      "entry": 60.31,
+      "lev": 20.0,
+      "liq": 139.2923272382
+     }
+    ]
+   },
+   {
+    "addr": "0x8553\u2026737f",
+    "account": 133690169,
+    "pnl_30d": 16508652,
+    "roi_30d": 14.1,
+    "positions": []
+   },
+   {
+    "addr": "0x1ab1\u202652e3",
+    "account": 125496157,
+    "pnl_30d": 16044875,
+    "roi_30d": 14.7,
+    "positions": []
+   },
+   {
+    "addr": "0xfe7c\u2026b7ae",
+    "account": 36776685,
+    "pnl_30d": 13748775,
+    "roi_30d": 37.8,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 6352670,
+      "entry": 44006.7,
+      "lev": 40.0,
+      "liq": 82597.817059925
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 263376,
+      "entry": 2174.51,
+      "lev": 25.0,
+      "liq": 26944.3240323963
+     }
+    ]
+   },
+   {
+    "addr": "0x493d\u202663e3",
+    "account": 92111696,
+    "pnl_30d": 11640455,
+    "roi_30d": 14.5,
+    "positions": []
+   },
+   {
+    "addr": "0xecb6\u20262b00",
+    "account": 82172800,
+    "pnl_30d": 11623946,
+    "roi_30d": 13.4,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 20971728,
+      "entry": 49417.3,
+      "lev": 20.0,
+      "liq": 111504.4713551222
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 10364232,
+      "entry": 1575.39,
+      "lev": 15.0,
+      "liq": 5562.0615617408
+     },
+     {
+      "coin": "SOL",
+      "side": "short",
+      "usd": 14064338,
+      "entry": 59.6473,
+      "lev": 20.0,
+      "liq": 171.6976205766
+     }
+    ]
+   },
+   {
+    "addr": "0x856c\u2026910d",
+    "account": 56012127,
+    "pnl_30d": 11507448,
+    "roi_30d": 21.0,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 914737,
+      "entry": 66490.6,
+      "lev": 20.0,
+      "liq": 76041.8212313226
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 44628,
+      "entry": 1676.34,
+      "lev": 20.0,
+      "liq": 18872.5520498017
+     },
+     {
+      "coin": "SOL",
+      "side": "long",
+      "usd": 49874,
+      "entry": 80.9431,
+      "lev": 20.0,
+      "liq": null
+     }
+    ]
+   },
+   {
+    "addr": "0x3258\u20263943",
+    "account": 91632400,
+    "pnl_30d": 11237707,
+    "roi_30d": 14.0,
+    "positions": []
+   },
+   {
+    "addr": "0x082e\u2026ca88",
+    "account": 21810206,
+    "pnl_30d": 10759398,
+    "roi_30d": 51.1,
+    "positions": []
+   },
+   {
+    "addr": "0x9a80\u20263cf2",
+    "account": 27902928,
+    "pnl_30d": 10735154,
+    "roi_30d": 62.5,
+    "positions": []
+   },
+   {
+    "addr": "0x659d\u20269d63",
+    "account": 64115087,
+    "pnl_30d": 10504747,
+    "roi_30d": 19.5,
+    "positions": []
+   },
+   {
+    "addr": "0xe657\u2026f300",
+    "account": 11021593,
+    "pnl_30d": 9777879,
+    "roi_30d": 254.4,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "long",
+      "usd": 9887200,
+      "entry": 49157.7,
+      "lev": 6.0,
+      "liq": 3907.6907936456
+     }
+    ]
+   },
+   {
+    "addr": "0xfec4\u20266635",
+    "account": 78998087,
+    "pnl_30d": 9755032,
+    "roi_30d": 14.1,
+    "positions": []
+   },
+   {
+    "addr": "0xc8b5\u20268891",
+    "account": 24112596,
+    "pnl_30d": 9696106,
+    "roi_30d": 67.3,
+    "positions": []
+   },
+   {
+    "addr": "0x218a\u20267da2",
+    "account": 16471603,
+    "pnl_30d": 9693728,
+    "roi_30d": 98.9,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 54766920,
+      "entry": 71628.9,
+      "lev": 8.0,
+      "liq": 62651.5204564331
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 8490,
+      "entry": 2208.16,
+      "lev": 10.0,
+      "liq": 12787.5073350222
+     }
+    ]
+   },
+   {
+    "addr": "0x7aa1\u2026864c",
+    "account": 78541195,
+    "pnl_30d": 9293085,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0x5d28\u2026caca",
+    "account": 23739228,
+    "pnl_30d": 9239229,
+    "roi_30d": 63.7,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "long",
+      "usd": 73145247,
+      "entry": 42926.3,
+      "lev": 20.0,
+      "liq": 34149.9881269173
+     }
+    ]
+   },
+   {
+    "addr": "0xf8e3\u2026af4d",
+    "account": 71237700,
+    "pnl_30d": 9110072,
+    "roi_30d": 14.7,
+    "positions": []
+   },
+   {
+    "addr": "0x519c\u20266a47",
+    "account": 27144308,
+    "pnl_30d": 9106953,
+    "roi_30d": 50.5,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 12359000,
+      "entry": 45551.4,
+      "lev": 20.0,
+      "liq": 146825.1715239664
+     }
+    ]
+   },
+   {
+    "addr": "0xb695\u2026a92d",
+    "account": 14082382,
+    "pnl_30d": 8978219,
+    "roi_30d": 46.1,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 1634003,
+      "entry": 65156.3,
+      "lev": 20.0,
+      "liq": 123825.4019721306
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 101279,
+      "entry": 1611.98,
+      "lev": 20.0,
+      "liq": 39638.4308673962
+     }
+    ]
+   },
+   {
+    "addr": "0x6910\u2026feda",
+    "account": 15143204,
+    "pnl_30d": 8804003,
+    "roi_30d": 138.9,
+    "positions": []
+   },
+   {
+    "addr": "0xe867\u2026c78e",
+    "account": 77120973,
+    "pnl_30d": 8802831,
+    "roi_30d": 12.9,
+    "positions": []
+   },
+   {
+    "addr": "0x4e14\u20260eab",
+    "account": 70143262,
+    "pnl_30d": 8603715,
+    "roi_30d": 14.0,
+    "positions": []
+   },
+   {
+    "addr": "0xbdfa\u20265c50",
+    "account": 66099714,
+    "pnl_30d": 8136078,
+    "roi_30d": 10.6,
+    "positions": []
+   },
+   {
+    "addr": "0xd0e2\u20264018",
+    "account": 68010778,
+    "pnl_30d": 8043595,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0x45d2\u20264029",
+    "account": 43003948,
+    "pnl_30d": 8025134,
+    "roi_30d": 16.5,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 19774400,
+      "entry": 77001.5,
+      "lev": 20.0,
+      "liq": 111332.0506778519
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 22031235,
+      "entry": 2443.6,
+      "lev": 20.0,
+      "liq": 3341.0471729939
+     },
+     {
+      "coin": "SOL",
+      "side": "short",
+      "usd": 1760739,
+      "entry": 93.2845,
+      "lev": 20.0,
+      "liq": 897.2356973516
+     }
+    ]
+   },
+   {
+    "addr": "0xdf95\u20267d72",
+    "account": 48287154,
+    "pnl_30d": 7829506,
+    "roi_30d": 13.9,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "short",
+      "usd": 53301484,
+      "entry": 54150.6,
+      "lev": 40.0,
+      "liq": 81227.9274558603
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 60172210,
+      "entry": 1736.14,
+      "lev": 25.0,
+      "liq": 2472.5077615176
+     },
+     {
+      "coin": "SOL",
+      "side": "short",
+      "usd": 146839,
+      "entry": 77.9686,
+      "lev": 20.0,
+      "liq": 13956.1243308716
+     }
+    ]
+   },
+   {
+    "addr": "0xf969\u20269e12",
+    "account": 60349444,
+    "pnl_30d": 7401197,
+    "roi_30d": 14.0,
+    "positions": []
+   },
+   {
+    "addr": "0xff4c\u2026463c",
+    "account": 46179134,
+    "pnl_30d": 7277802,
+    "roi_30d": 15.9,
+    "positions": []
+   },
+   {
+    "addr": "0x0242\u2026ffa1",
+    "account": 30058243,
+    "pnl_30d": 7049687,
+    "roi_30d": 25.2,
+    "positions": []
+   },
+   {
+    "addr": "0xef40\u20269956",
+    "account": 58008900,
+    "pnl_30d": 6856764,
+    "roi_30d": 13.0,
+    "positions": []
+   },
+   {
+    "addr": "0x03b9\u202630fa",
+    "account": 54365415,
+    "pnl_30d": 6575154,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0xf47a\u2026b942",
+    "account": 53528615,
+    "pnl_30d": 6329506,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0xf517\u2026c032",
+    "account": 13787466,
+    "pnl_30d": 6324683,
+    "roi_30d": 62.7,
+    "positions": [
+     {
+      "coin": "BTC",
+      "side": "long",
+      "usd": 42373049,
+      "entry": 49454.5,
+      "lev": 40.0,
+      "liq": 39450.5606980921
+     },
+     {
+      "coin": "ETH",
+      "side": "short",
+      "usd": 24540493,
+      "entry": 1564.01,
+      "lev": 25.0,
+      "liq": 2112.6849702703
+     },
+     {
+      "coin": "SOL",
+      "side": "short",
+      "usd": 9802243,
+      "entry": 53.7339,
+      "lev": 20.0,
+      "liq": 110.9546347355
+     }
+    ]
+   },
+   {
+    "addr": "0x5a26\u20262208",
+    "account": 51142447,
+    "pnl_30d": 6226542,
+    "roi_30d": 13.9,
+    "positions": []
+   },
+   {
+    "addr": "0x4f86\u202677f1",
+    "account": 46285690,
+    "pnl_30d": 5717942,
+    "roi_30d": 14.1,
+    "positions": []
+   },
+   {
+    "addr": "0x6183\u20264318",
+    "account": 43626704,
+    "pnl_30d": 5647734,
+    "roi_30d": 14.8,
+    "positions": []
+   },
+   {
+    "addr": "0x9105\u20260541",
+    "account": 43299874,
+    "pnl_30d": 5410971,
+    "roi_30d": 14.3,
+    "positions": []
+   },
+   {
+    "addr": "0xa9b9\u20263bbd",
+    "account": 23993863,
+    "pnl_30d": 5400579,
+    "roi_30d": 28.8,
+    "positions": []
+   },
+   {
+    "addr": "0x2824\u2026d9ca",
+    "account": 34684175,
+    "pnl_30d": 5348383,
+    "roi_30d": 17.1,
+    "positions": []
+   },
+   {
+    "addr": "0x80d7\u202609b9",
+    "account": 41488678,
+    "pnl_30d": 5295730,
+    "roi_30d": 14.6,
+    "positions": []
+   },
+   {
+    "addr": "0xf992\u2026d625",
+    "account": 43112444,
+    "pnl_30d": 5212591,
+    "roi_30d": 12.9,
+    "positions": []
+   },
+   {
+    "addr": "0x931d\u202692c5",
+    "account": 43958538,
+    "pnl_30d": 5201225,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0xb6a4\u20261d47",
+    "account": 43958538,
+    "pnl_30d": 5201225,
+    "roi_30d": 13.4,
+    "positions": []
+   },
+   {
+    "addr": "0x5c28\u20266ca6",
+    "account": 43957285,
+    "pnl_30d": 5199969,
+    "roi_30d": 13.4,
+    "positions": []
+   }
+  ]
+ },
+ "okx_top": {
+  "BTC": {
+   "top_pos_ratio": 0.9705634790358344,
+   "top_pos_ratio_24h_ago": 0.9752396976237204,
+   "top_acct_ratio": 1.318001978239367,
+   "top_acct_ratio_24h_ago": 1.2602089268755936,
+   "all_acct_ratio": 1.4422293401665598,
+   "all_acct_ratio_24h_ago": 1.32788618667692
+  },
+  "ETH": {
+   "top_pos_ratio": 0.9129589317182591,
+   "top_pos_ratio_24h_ago": 0.9177231666079285,
+   "top_acct_ratio": 1.6755395683453238,
+   "top_acct_ratio_24h_ago": 1.6153295128939829,
+   "all_acct_ratio": 1.96602056030762,
+   "all_acct_ratio_24h_ago": 1.8730189483473476
+  }
+ },
+ "coinbase_premium": {
+  "now_pct": -0.097,
+  "avg24_pct": -0.085,
+  "coinbase": 49411.54,
+  "okx": 49459.3
+ },
+ "taker": {
+  "BTC": {
+   "spot": {
+    "net4h_pct": -16.3,
+    "net24h_pct": -0.4
+   },
+   "contracts": {
+    "net4h_pct": 0.6,
+    "net24h_pct": -0.4
+   }
+  },
+  "ETH": {
+   "spot": {
+    "net4h_pct": 8.7,
+    "net24h_pct": 5.7
+   },
+   "contracts": {
+    "net4h_pct": 4.5,
+    "net24h_pct": -1.8
+   }
+  }
+ },
+ "read": [
+  "Top HL traders BTC: net SHORT (-33%), 3L/9S, avg entry 56372.5",
+  "  fresh (entered near now): 2L/1S, net +43%",
+  "Top HL traders ETH: net SHORT (-95%), 1L/8S, avg entry 1819.53",
+  "  fresh (entered near now): 1L/3S, net -84%",
+  "OKX BTC: top traders L/S 0.97 vs everyone 1.44",
+  "Coinbase premium -0.097% (24h avg -0.085)",
+  "BTC taker flow 24h: spot -0.4%, perps -0.4%"
+ ]
+}
