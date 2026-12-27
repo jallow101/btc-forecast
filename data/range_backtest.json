@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27T00:34+00:00",
+ "made": "2026-12-27T07:47+00:00",
  "period": {
   "BTC": [
    "2025-11-22",
@@ -15,21 +15,21 @@
   ]
  },
  "every_fill": {
-  "n": 591,
+  "n": 589,
   "avg_pct": -0.29,
-  "win_pct": 45,
+  "win_pct": 44,
   "tp_pct": 41,
-  "usd_total_2500": -4212,
+  "usd_total_2500": -4318,
   "by_exit": {
    "not moving": 274,
-   "TP": 245,
+   "TP": 243,
    "stop": 65,
    "3 days": 7
   },
   "by_coin": {
-   "BTC": -0.25,
+   "BTC": -0.27,
    "ETH": -0.43,
-   "SOL": -0.18
+   "SOL": -0.19
   }
  },
  "setup_only": {
@@ -72,19 +72,19 @@
   }
  },
  "magnet_only": {
-  "n": 145,
-  "avg_pct": -0.26,
-  "win_pct": 41,
-  "tp_pct": 39,
-  "usd_total_2500": -954,
+  "n": 144,
+  "avg_pct": -0.22,
+  "win_pct": 42,
+  "tp_pct": 40,
+  "usd_total_2500": -790,
   "by_exit": {
-   "not moving": 79,
-   "TP": 56,
+   "not moving": 77,
+   "TP": 57,
    "stop": 10
   },
   "by_coin": {
-   "BTC": -0.33,
-   "ETH": -0.34,
+   "BTC": -0.28,
+   "ETH": -0.27,
    "SOL": -0.07
   }
  },
