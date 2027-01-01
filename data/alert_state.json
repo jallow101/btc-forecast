@@ -1,12 +1,12 @@
 {
  "last_week_checked": "2026-12-27",
  "odds": {
-  "55000": 95.4,
-  "50000": 79.7
+  "55000": 96.4,
+  "50000": 83.2
  },
  "last_digest": "2026-12-27",
- "last_close": 49947.42,
- "last_date": "2026-12-30",
+ "last_close": 49319.82,
+ "last_date": "2026-12-31",
  "health": {
   "btc": "WARNING",
   "eth": "OK",
