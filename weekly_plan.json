@@ -1,0 +1,51 @@
+{
+ "made": "2027-01-02T03:03:06.233040+00:00",
+ "revised": true,
+ "plans": {
+  "BTC": {
+   "price": 47157.0,
+   "trend": "none",
+   "heavy": "below",
+   "case": "range",
+   "inval": null,
+   "mtf_up": 51799.202405393335,
+   "mtf_dn": 41800.47527779792,
+   "mtf_up_w": 4.798395887101989,
+   "mtf_dn_w": 9.654464498952954
+  },
+  "ETH": {
+   "price": 1542.4,
+   "trend": "none",
+   "heavy": "above",
+   "case": "range",
+   "inval": null,
+   "mtf_up": 1716.4170183185624,
+   "mtf_dn": 1252.1804579838258,
+   "mtf_up_w": 10.91487715844747,
+   "mtf_dn_w": 7.2045201108969605
+  },
+  "SOL": {
+   "price": 57.841,
+   "trend": "none",
+   "heavy": "below",
+   "case": "range",
+   "inval": null,
+   "mtf_up": 63.421842724934415,
+   "mtf_dn": 52.209657443253626,
+   "mtf_up_w": 8.409206097901228,
+   "mtf_dn_w": 16.335704940566764
+  },
+  "WLD": {
+   "price": 0.21301,
+   "trend": "down",
+   "heavy": "below",
+   "case": "with",
+   "inval": 0.2503138390048675,
+   "mtf_up": 0.2503138390048675,
+   "mtf_dn": 0.20679602260744268,
+   "mtf_up_w": 2.9955512825729986,
+   "mtf_dn_w": 7.860971606797797
+  }
+ },
+ "text": "\ud83d\udce3 Mid-week update \u2014 week of 02 Jan 2027\nWhat changed: ETH new big cluster below at $1,252\n\nBTC $47,157 (-4.2% 24h) \u00b7 4h nonetrend \u00b7 daily RSI6 39\nDaily MA7 $48,602 \u00b7 MA25 $47,448\n7-day map: above $48,427 (+2.7%, 3.2) | below $44,058 (-6.6%, 19.7)\n1-month map: above $51,799 (+9.8%, 4.8) | below $41,800 (-11.4%, 9.7)\n\u2192 Liquidity heavier below; it gives no clear lean\n\u2022 Range: $44,058 \u2013 $48,427 (7-day clusters). Nearest one usually gets hit first\n\u2022 No 4h trend: fade the range edges, or wait for a trend before trusting a direction\n\u2022 Invalidation: Break and 4h close outside the range sets the next direction\n\u2022 Buy-the-dip zones (liquidity below): $44,058, $41,800\n\u2022 Model, week to 2027-01-10: $42,961\u2013$52,221 (median $47,426)\n\nETH $1,542 (-3.1% 24h) \u00b7 4h nonetrend \u00b7 daily RSI6 45\nDaily MA7 $1,568 \u00b7 MA25 $1,511\n7-day map: above $1,659 (+7.5%, 9.0) | below $1,503 (-2.6%, 26.9)\n1-month map: above $1,716 (+11.3%, 10.9) | below $1,252 (-18.8%, 7.2)\n\u2192 Liquidity heavier above; it gives no clear lean\n\u2022 Range: $1,503 \u2013 $1,659 (7-day clusters). Nearest one usually gets hit first\n\u2022 No 4h trend: fade the range edges, or wait for a trend before trusting a direction\n\u2022 Invalidation: Break and 4h close outside the range sets the next direction\n\u2022 Buy-the-dip zones (liquidity below): $1,503, $1,252\n\u2022 Model, week to 2027-01-10: $1,442\u2013$1,690 (median $1,564)\n\nSOL $57.84 (-3.6% 24h) \u00b7 4h nonetrend \u00b7 daily RSI6 35\nDaily MA7 $59.39 \u00b7 MA25 $58.66\n7-day map: above $59.50 (+2.9%, 2.5) | below $53.98 (-6.7%, 18.8)\n1-month map: above $63.42 (+9.6%, 8.4) | below $52.21 (-9.7%, 16.3)\n\u2192 Liquidity heavier below; it gives no clear lean\n\u2022 Range: $53.98 \u2013 $59.50 (7-day clusters). Nearest one usually gets hit first\n\u2022 No 4h trend: fade the range edges, or wait for a trend before trusting a direction\n\u2022 Invalidation: Break and 4h close outside the range sets the next direction\n\u2022 Buy-the-dip zones (liquidity below): $53.98, $52.21\n\u2022 Model, week to 2027-01-10: $54.00\u2013$65.00 (median $58.00)\n\nWLD $0.2130 (-7.7% 24h) \u00b7 4h downtrend \u00b7 daily RSI6 30\nDaily MA7 $0.2352 \u00b7 MA25 $0.2290\n7-day map: above $0.2293 (+7.6%, 2.7) | below $0.2036 (-4.4%, 5.5)\n1-month map: above $0.2503 (+17.5%, 3.0) | below $0.2068 (-2.9%, 7.9)\n\u2192 Liquidity heavier below; it agrees with the trend (the case with a backtest edge)\n\u2022 A (main, backtest edge): trend and liquidity both point down \u2192 sweep toward $0.2036\n\u2022 B: relief bounce into $0.2293 first, then lower\n\u2022 Invalidation: 4h close above $0.2503 cancels the bearish plan\n\u2022 Buy-the-dip zones (liquidity below): $0.2068, $0.2036\n\nExpected daily ranges (model, UTC days; 80% range in brackets):\n\u2022 BTC Sat: low $46,988 ($45,281\u2013$47,243) \u00b7 high $48,530 ($47,643\u2013$49,274)\n\u2022 BTC Sun: low $47,205 ($44,543\u2013$48,163) \u00b7 high $48,997 ($46,874\u2013$50,328)\n\u2022 ETH Sat: low $1,534 ($1,463\u2013$1,544) \u00b7 high $1,571 ($1,551\u2013$1,632)\n\u2022 ETH Sun: low $1,537 ($1,425\u2013$1,585) \u00b7 high $1,573 ($1,509\u2013$1,668)\n\u2022 SOL Sat: low $58.03 ($54.88\u2013$58.55) \u00b7 high $59.70 ($58.82\u2013$61.48)\n\u2022 SOL Sun: low $57.99 ($53.69\u2013$60.06) \u00b7 high $60.14 ($57.46\u2013$62.46)\n\nReal leverage (OKX perps):\n\u2022 BTC: Funding negative (-0.008%/8h): shorts are crowded \u2014 fuel for a squeeze up. Open interest -4.6% in 24h: leverage is being flushed out \u2014 moves after a flush are often cleaner. Long/short accounts 2.36: most traders are long \u2014 the crowd is often wrong at extremes (leans bearish). Last 24h on OKX: $23.4M longs and $4.9M shorts liquidated \u2014 mostly longs got wiped.\n\u2022 ETH: Funding normal (+0.000%/8h): no side is badly crowded. Open interest -0.9% in 24h: leverage steady. Long/short accounts 2.90: most traders are long \u2014 the crowd is often wrong at extremes (leans bearish). Last 24h on OKX: $22.4M longs and $5.3M shorts liquidated \u2014 mostly longs got wiped.\n\n1% long setup: paper only, alerts off. 87 trades, 40.2% wins, -0.39% per trade after fees (random entries -0.34%)\n\nCalendar: no high-impact US data in this window\n\nHeadlines that could move it:\n\u2022 \u26a0\ufe0f Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software (Decrypt)\n\u2022 Fed officials float larger rate hikes as inflation progress stalls (Cointelegraph)\n\u2022 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs (Decrypt)\n\u2022 US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (Cointelegraph)\n\u2022 Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (Cointelegraph)\n\u2022 Ethereum researcher claims AI advance that could weaken crypto wallet security (Cointelegraph)\n\nLiquidity = estimates from candles (backtest: useful as targets when they agree with the trend; buying a sweep alone did not work). Not financial advice.\nhttps://jallow101.github.io/btc-forecast/liquidity.html"
+}
