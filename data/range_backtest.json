@@ -1,5 +1,5 @@
 {
- "made": "2027-01-02T00:34+00:00",
+ "made": "2027-01-02T08:31+00:00",
  "period": {
   "BTC": [
    "2025-11-28",
@@ -15,13 +15,13 @@
   ]
  },
  "every_fill": {
-  "n": 591,
+  "n": 590,
   "avg_pct": -0.31,
   "win_pct": 44,
   "tp_pct": 41,
-  "usd_total_2500": -4587,
+  "usd_total_2500": -4585,
   "by_exit": {
-   "not moving": 276,
+   "not moving": 275,
    "TP": 242,
    "stop": 66,
    "3 days": 7
@@ -54,21 +54,21 @@
   ]
  },
  "oversold_only": {
-  "n": 157,
+  "n": 156,
   "avg_pct": -0.39,
-  "win_pct": 43,
+  "win_pct": 44,
   "tp_pct": 42,
-  "usd_total_2500": -1531,
+  "usd_total_2500": -1528,
   "by_exit": {
    "TP": 66,
-   "not moving": 63,
+   "not moving": 62,
    "stop": 26,
    "3 days": 2
   },
   "by_coin": {
    "BTC": -0.48,
    "ETH": -0.8,
-   "SOL": 0.16
+   "SOL": 0.17
   }
  },
  "magnet_only": {
